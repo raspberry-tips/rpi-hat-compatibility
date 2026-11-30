@@ -4,6 +4,7 @@ Which Raspberry Pi HATs, cases and add-on boards work together? This dataset des
 
 - **Interactive tool:** [HAT-Check on raspberry.tips](https://raspberry.tips/en/raspberry-pi-hat-check) (German: [raspberry.tips/raspberry-pi-hat-check](https://raspberry.tips/raspberry-pi-hat-check))
 - **Source repository with the rules engine:** [github.com/raspberry-tips/rpi-hat-compatibility](https://github.com/raspberry-tips/rpi-hat-compatibility)
+- **Citable, versioned archive:** [doi.org/10.5281/zenodo.24691627](https://doi.org/10.5281/zenodo.24691627)
 
 This is a mirror. The GitHub repository is the canonical source and updates first.
 
@@ -28,7 +29,7 @@ This is a mirror. The GitHub repository is the canonical source and updates firs
 
 ## Citation
 
-Philipp Schweizer, *Raspberry Pi HAT compatibility dataset*, raspberry.tips, 2026.
+Philipp Schweizer, *Raspberry Pi HAT compatibility dataset*, raspberry.tips, 2026. DOI: [10.5281/zenodo.24691627](https://doi.org/10.5281/zenodo.24691627)
 
 ## License
 

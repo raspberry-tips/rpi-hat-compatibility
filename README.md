@@ -1,5 +1,7 @@
 # Raspberry Pi HAT compatibility dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24691627.svg)](https://doi.org/10.5281/zenodo.24691627)
+
 Which Raspberry Pi HATs, cases and add-on boards can be used together? This dataset describes 88 variants of
 75 boards from 15 manufacturers: which GPIO pins, buses, I²C addresses and Pi 5 connectors (PCIe, fan, PoE) each
 one uses, whether it passes the GPIO header through, and where it mounts. A rules engine checks all 3,814 pairs
@@ -9,6 +11,8 @@ document it comes from.
 Interactive version: [HAT-Check on raspberry.tips](https://raspberry.tips/en/raspberry-pi-hat-check) · German:
 [raspberry.tips/raspberry-pi-hat-check](https://raspberry.tips/raspberry-pi-hat-check). The tool also shows the
 supporting passages from the manufacturers' documents; they are not part of this dataset.
+
+Mirrors: [Hugging Face](https://huggingface.co/datasets/raspberry-tips/raspberry-pi-hat-compatibility) · [Kaggle](https://www.kaggle.com/datasets/philippschweizer/raspberry-pi-hat-compatibility). This repository stays the canonical source and updates first.
 
 ## Files
 
@@ -78,7 +82,8 @@ stated" from "not relevant". The source documents themselves are not part of thi
 
 ## Citation
 
-Philipp Schweizer, "Raspberry Pi HAT compatibility dataset", raspberry.tips, November 2026. See `CITATION.cff`.
+Philipp Schweizer, "Raspberry Pi HAT compatibility dataset", raspberry.tips, November 2026.
+DOI: [10.5281/zenodo.24691627](https://doi.org/10.5281/zenodo.24691627) (always resolves to the latest version). See `CITATION.cff`.
 
 ## Licence
 
