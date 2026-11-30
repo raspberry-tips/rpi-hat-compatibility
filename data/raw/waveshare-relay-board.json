@@ -1,0 +1,169 @@
+{
+ "board_name": "RPi Relay Board",
+ "manufacturer": "Waveshare",
+ "variants": [
+  {
+   "variant_name": "RPi Relay Board (3 channels)",
+   "form_factor": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/RPi_Relay_Board"
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://www.waveshare.com/w/upload/d/d7/RPi-Relay-Board-Schematic.pdf"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Relays are too tall to stack multiple boards",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/RPi_Relay_Board"
+   },
+   "power_requirements": {
+    "value": "Needs 5V, 3.3V and GND from the Pi",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/RPi_Relay_Board"
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [
+    {
+     "physical_pin": 37,
+     "bcm_gpio": 26,
+     "wiringpi_pin": 25,
+     "signal_label": "CH1 (P25)",
+     "function": "gpio-output",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RPi_Relay_Board"
+    },
+    {
+     "physical_pin": 38,
+     "bcm_gpio": 20,
+     "wiringpi_pin": 28,
+     "signal_label": "CH2 (P28)",
+     "function": "gpio-output",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RPi_Relay_Board"
+    },
+    {
+     "physical_pin": 40,
+     "bcm_gpio": 21,
+     "wiringpi_pin": 29,
+     "signal_label": "CH3 (P29)",
+     "function": "gpio-output",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RPi_Relay_Board"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RPi_Relay_Board"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "3.3V",
+     "function": "power-3v3",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RPi_Relay_Board"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RPi_Relay_Board"
+    }
+   ],
+   "buses_used": [],
+   "i2c_devices": [],
+   "compatible_pi_models": [],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RPi_Relay_Board"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Multiple RPi Relay Boards cannot be stacked because the relays are too tall; use Dupont cables instead",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RPi_Relay_Board"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Works with Horizon RDK X3 (demo provided)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RPi_Relay_Board"
+    },
+    {
+     "statement": "Works with VisionFive2 (demo provided)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RPi_Relay_Board"
+    }
+   ],
+   "variant_id": "waveshare-relay-board",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

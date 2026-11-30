@@ -1,0 +1,341 @@
+{
+ "board_name": "Radxa Penta SATA HAT",
+ "manufacturer": "Radxa",
+ "variants": [
+  {
+   "variant_name": "Penta SATA HAT (base board, optional top board) on Raspberry Pi 5",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+   },
+   "mount_position": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/penta-for-rpi5"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+   },
+   "height_or_spacers": {
+    "value": "Copper pillars are supplied. The height is not stated.",
+    "evidence_type": "stated",
+    "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+   },
+   "power_requirements": {
+    "value": "Three power modes: Type-C to the Pi 5, 12V DC jack on the HAT (5.5/2.5mm, center positive; e.g. 12V/5A), or a D-shaped 4-pin ATX/SFX connector. Only one at a time. eSATA needs 12V DC or ATX. HDD peak current must be below 2.2A.",
+    "evidence_type": "stated",
+    "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/penta-for-rpi5"
+   },
+   "device_tree_overlay": {
+    "value": "dtparam=pciex1 required. dtoverlay=pcie-32bit-dma-pi5 is needed for JMB585 on newer kernels. dtparam=pciex1_gen=3 is optional.",
+    "evidence_type": "stated",
+    "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/penta-for-rpi5"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "VCC",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 4,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "VCC",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 3,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "I2C_SDA",
+     "function": "i2c",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 5,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "I2C_SCL",
+     "function": "i2c",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 6,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 9,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 14,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 20,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 25,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 30,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 34,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 39,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 11,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO (top board key)",
+     "function": "gpio-input",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 16,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO (reset OLED)",
+     "function": "gpio-output",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "physical_pin": 33,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "PWM (tb-fan speed)",
+     "function": "pwm",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/sata-hat-top-board"
+    },
+    {
+     "bus": "pwm",
+     "chip_select": "",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "bus": "other",
+     "chip_select": "PCIe (JMB585 controller)",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/penta-for-rpi5"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x3c",
+     "device": "SSD1306 OLED on optional top board",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/sata-hat-top-board"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/penta-for-rpi5"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/penta-for-rpi5"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/penta-for-rpi5"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/sata-hat-top-board"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Use only one power input at a time",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/penta-for-rpi5"
+    },
+    {
+     "statement": "eSATA requires the 12V DC or ATX/SFX supply (not Type-C power)",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/penta-for-rpi5"
+    },
+    {
+     "statement": "On newer kernels the JMB585 needs dtoverlay=pcie-32bit-dma-pi5 on Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/penta-for-rpi5"
+    },
+    {
+     "statement": "The rockpi-penta package may fail on a fresh Raspberry Pi OS trixie install",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/sata-hat-top-board"
+    },
+    {
+     "statement": "HDD peak current must be below 2.2A",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat"
+    },
+    {
+     "statement": "Do not populate both pin-8 select resistors (R563 and R573)",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.radxa.com/Penta_SATA_HAT"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Works with the Raspberry Pi 5 PCIe port",
+     "evidence_type": "stated",
+     "source_url": "https://docs.radxa.com/en/accessories/storage/penta-sata-hat/penta-for-rpi5"
+    }
+   ],
+   "variant_id": "radxa-penta-sata-hat",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": true,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

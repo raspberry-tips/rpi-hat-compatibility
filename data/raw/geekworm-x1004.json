@@ -1,0 +1,178 @@
+{
+ "board_name": "Geekworm X1004 Dual NVMe Shield",
+ "manufacturer": "Geekworm",
+ "variants": [
+  {
+   "variant_name": "X1004 (V1.1)",
+   "form_factor": {
+    "value": "other",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1004"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1004"
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": true,
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1004"
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1004"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1004"
+   },
+   "height_or_spacers": {
+    "value": "4x M2.5x17.5mm F/F spacers supplied",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1004"
+   },
+   "power_requirements": {
+    "value": "5V DC ±5% supplied via the PCIe FFC and the 40-pin header; converted to 3.3V max 3.5A + 3.5A for the two SSDs. FFC cable rated 5V/1A, max 5W.",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1004"
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "other",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "No PCIe Gen 3 speed due to ASM1182e switch; Hailo-8 and SSD share PCIe 2.0 bandwidth",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    },
+    {
+     "statement": "NVMe only: M.2 SATA, AHCI and other non-NVMe M.2 devices don't work",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    },
+    {
+     "statement": "Raspberry Pi OS Bullseye does not support PCIe",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    },
+    {
+     "statement": "SSDs with MAP1202 controller not backward compatible with PCIe Gen 2",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Can be stacked with other HATs via the 40-pin header",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    },
+    {
+     "statement": "Compatible with the official Raspberry Pi active cooler",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    },
+    {
+     "statement": "Compatible with the official passive cooler",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    },
+    {
+     "statement": "Supports Hailo-8 AI accelerator in one slot while booting from SSD in the other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    },
+    {
+     "statement": "Supports NVMe boot with bootloader 2024-05-17 or later",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    },
+    {
+     "statement": "Supports HAT+ STANDBY power state",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    },
+    {
+     "statement": "Matching case P579-V2 / P579-V3",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1004"
+    }
+   ],
+   "variant_id": "geekworm-x1004",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": true,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "upload_type": "dataset",
+  "title": "Raspberry Pi HAT compatibility dataset: pins, buses and conflicts of 75 add-on boards",
+  "creators": [
+    {
+      "name": "Schweizer, Philipp",
+      "affiliation": "raspberry.tips",
+      "orcid": "0009-0009-1016-6649"
+    }
+  ],
+  "description": "<p>GPIO pins, buses, I²C addresses, Pi 5 connectors (PCIe, fan, PoE), mounting position and GPIO pass-through of 88 variants of 75 Raspberry Pi HATs, cases and add-on boards from 15 manufacturers, with a rules-based conflict check of all 3,814 pairs.</p><p><strong>Evidence.</strong> Every stated fact records its evidence type (stated in a manufacturer document, research, product photo, measurement) and, where possible, the source URL (<code>data/evidence.csv</code>). Facts the manufacturer does not state stay <code>unknown</code> and lead to an <code>unclear</code> finding, never to a clean result.</p><p><strong>Files.</strong> <code>data/variants.csv</code>, <code>data/pairs.csv</code>, <code>data/findings.csv</code>, <code>data/evidence.csv</code>, <code>data/raw/</code> (full JSON per board), <code>scripts/conflicts.py</code> (rules engine).</p><p>Data licensed CC BY 4.0, code MIT. Interactive version: <a href=\"https://raspberry.tips/en/raspberry-pi-hat-check\">HAT-Check on raspberry.tips</a>.</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Raspberry Pi",
+    "HAT",
+    "GPIO",
+    "hardware compatibility",
+    "single-board computers",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://raspberry.tips/en/raspberry-pi-hat-check",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://raspberry.tips/raspberry-pi-hat-check",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-other"
+    }
+  ]
+}

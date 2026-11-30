@@ -1,0 +1,176 @@
+{
+ "board_name": "Pimoroni Inky pHAT",
+ "manufacturer": "Pimoroni",
+ "variants": [
+  {
+   "variant_name": "Inky pHAT (250x122 e-paper; red/black/white, yellow/black/white, black/white)",
+   "form_factor": {
+    "value": "pHAT",
+    "evidence_type": "stated",
+    "source_url": "https://github.com/pimoroni/inky"
+   },
+   "mount_position": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "device_tree_overlay": {
+    "value": "dtoverlay=spi0-0cs may be needed so the library can claim the chip-select pin GPIO8",
+    "evidence_type": "stated",
+    "source_url": "https://github.com/pimoroni/inky"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 8,
+     "wiringpi_pin": -1,
+     "signal_label": "Chip Select (GPIO8, spi0 CS0)",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/inky"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO10",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 11,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO11",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 17,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO17",
+     "function": "gpio",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 22,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO22",
+     "function": "gpio",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 27,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO27",
+     "function": "gpio",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "spi0",
+     "chip_select": "CE0 (GPIO8, claimed by the library as chip select; spi0 hardware CS disabled via spi0-0cs)",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/inky"
+    },
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/inky"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x50",
+     "device": "ID EEPROM read by the Inky library on I2C bus 1",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/inky/blob/main/inky/eeprom.py"
+    }
+   ],
+   "compatible_pi_models": [],
+   "other_connectors_used": [],
+   "stated_incompatibilities": [
+    {
+     "statement": "GPIO8 cannot be used by the library while it is claimed by spi0 CS0; the workaround is adding dtoverlay=spi0-0cs to config.txt. Any other device that relies on spi0 CE0 will therefore conflict.",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/inky"
+    }
+   ],
+   "stated_compatibilities": [],
+   "variant_id": "pimoroni-inky-phat",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

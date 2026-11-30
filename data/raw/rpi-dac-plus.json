@@ -1,0 +1,148 @@
+{
+ "board_name": "Raspberry Pi DAC+",
+ "manufacturer": "Raspberry Pi Ltd",
+ "variants": [
+  {
+   "variant_name": "Raspberry Pi DAC+",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/audio/dac_plus.adoc"
+   },
+   "mount_position": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": true,
+    "evidence_type": "stated",
+    "source_url": "https://datasheets.raspberrypi.com/audio/dac-plus-hat-product-brief.pdf"
+   },
+   "hat_eeprom": {
+    "value": "yes",
+    "evidence_type": "research",
+    "source_url": "https://datasheets.raspberrypi.com/audio/dac-plus-hat-product-brief.pdf"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://datasheets.raspberrypi.com/audio/dac-plus-hat-product-brief.pdf"
+   },
+   "height_or_spacers": {
+    "value": "Board 58 mm x 65 mm with 4 x M2.5 corner holes; stacking height not stated",
+    "evidence_type": "stated",
+    "source_url": "https://datasheets.raspberrypi.com/audio/dac-plus-hat-product-brief.pdf"
+   },
+   "power_requirements": {
+    "value": "Powered by the Raspberry Pi through the 40-pin GPIO header; no external power source required",
+    "evidence_type": "stated",
+    "source_url": "https://datasheets.raspberrypi.com/audio/dac-plus-hat-product-brief.pdf"
+   },
+   "device_tree_overlay": {
+    "value": "iqaudio-dacplus (overlay titled 'Definitions for IQaudIO DAC+'; enables i2s, PCM5122 at 0x4c on i2c1, mute GPIO 22)",
+    "evidence_type": "stated",
+    "source_url": "https://github.com/raspberrypi/linux/blob/rpi-4.9.y/arch/arm/boot/dts/overlays/iqaudio-dacplus-overlay.dts"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 27,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO27 MUTE (headphone detect)",
+     "function": "gpio",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/audio/dac_plus.adoc"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 22,
+     "wiringpi_pin": -1,
+     "signal_label": "mute-gpios (GPIO22)",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/raspberrypi/linux/blob/rpi-4.9.y/arch/arm/boot/dts/overlays/iqaudio-dacplus-overlay.dts"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2s",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/raspberrypi/linux/blob/rpi-4.9.y/arch/arm/boot/dts/overlays/iqaudio-dacplus-overlay.dts"
+    },
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/raspberrypi/linux/blob/rpi-4.9.y/arch/arm/boot/dts/overlays/iqaudio-dacplus-overlay.dts"
+    },
+    {
+     "bus": "i2c0-id",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://datasheets.raspberrypi.com/audio/dac-plus-hat-product-brief.pdf"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x4c",
+     "device": "PCM5122 (from manufacturer overlay iqaudio-dacplus)",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://github.com/raspberrypi/linux/blob/rpi-4.9.y/arch/arm/boot/dts/overlays/iqaudio-dacplus-overlay.dts"
+    }
+   ],
+   "compatible_pi_models": [],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://datasheets.raspberrypi.com/audio/dac-plus-hat-product-brief.pdf"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "research",
+     "source_url": ""
+    }
+   ],
+   "stated_incompatibilities": [],
+   "stated_compatibilities": [],
+   "variant_id": "rpi-dac-plus",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": true,
+    "uart0": false
+   }
+  }
+ ]
+}

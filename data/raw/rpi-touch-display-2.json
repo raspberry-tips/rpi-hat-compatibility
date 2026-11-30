@@ -1,0 +1,458 @@
+{
+ "board_name": "Raspberry Pi Touch Display 2",
+ "manufacturer": "Raspberry Pi Ltd",
+ "variants": [
+  {
+   "variant_name": "5-inch",
+   "form_factor": {
+    "value": "other",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "mount_position": {
+    "value": "cable-connected",
+    "evidence_type": "stated",
+    "source_url": "https://datasheets.raspberrypi.com/display/touch-display-2-product-brief.pdf"
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "height_or_spacers": {
+    "value": "Depth 16 mm; outline 91.5 x 143.5 mm; Pi can be mounted on back with M2.5 screws to four corner stand-offs",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "power_requirements": {
+    "value": "1.4 W; TFT 3.3 V at 55 mA; LED backlight 5 V at 250 mA; powered from Pi GPIO header",
+    "evidence_type": "stated",
+    "source_url": "https://datasheets.raspberrypi.com/display/touch-display-2-product-brief.pdf"
+   },
+   "device_tree_overlay": {
+    "value": "dtoverlay=vc4-kms-dsi-ili9881-5inch (append ,dsi0 for port 0 on Compute Modules); auto-detected on Pi B+ and later",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "physical_pin": 6,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "buses_used": [],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi B+ and later",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "model": "All Raspberry Pi Compute Module Interface (CMIO) Boards",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "dsi",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Incompatible with Raspberry Pi Zero series",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "statement": "Incompatible with Raspberry Pi Keyboard computers",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "statement": "Compute Modules do not auto-detect the display; overlay must be added in config.txt",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "statement": "On CM5 IO Board CAM/DISP 1 or CM4 IO Board DISP0, two jumpers must be added to J6",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Compatible with all Raspberry Pi computers from Raspberry Pi 1 Model B+ onwards, except Zero series",
+     "evidence_type": "stated",
+     "source_url": "https://datasheets.raspberrypi.com/display/touch-display-2-product-brief.pdf"
+    },
+    {
+     "statement": "Multiple Touch Display 2 supported on Raspberry Pi 5 and later and all CMIO Boards",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "variant_id": "rpi-touch-display-2",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  },
+  {
+   "variant_name": "7-inch",
+   "form_factor": {
+    "value": "other",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "mount_position": {
+    "value": "cable-connected",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "height_or_spacers": {
+    "value": "Depth 15 mm; outline 120 x 189.5 mm; Pi can be mounted on back with M2.5 screws",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "power_requirements": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "device_tree_overlay": {
+    "value": "dtoverlay=vc4-kms-dsi-ili9881-7inch (append ,dsi0 for port 0 on Compute Modules); auto-detected on Pi B+ and later",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "physical_pin": 6,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "buses_used": [],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi B+ and later",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "model": "All Raspberry Pi Compute Module Interface (CMIO) Boards",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "dsi",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Incompatible with Raspberry Pi Zero series",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "statement": "Incompatible with Raspberry Pi Keyboard computers",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "statement": "Compute Modules do not auto-detect the display; overlay must be added in config.txt",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "statement": "On CM5 IO Board CAM/DISP 1 or CM4 IO Board DISP0, two jumpers must be added to J6",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Multiple Touch Display 2 supported on Raspberry Pi 5 and later and all CMIO Boards",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "variant_id": "rpi-touch-display-2~1",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  },
+  {
+   "variant_name": "10-inch",
+   "form_factor": {
+    "value": "other",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "mount_position": {
+    "value": "cable-connected",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "height_or_spacers": {
+    "value": "Depth 15.5 mm; outline 166.9 x 248.1 mm; Pi can be mounted on back with M2.5 screws",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "power_requirements": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "device_tree_overlay": {
+    "value": "dtoverlay=vc4-kms-dsi-ili79600-10-1inch (append ,dsi0 for DISP0 on CM5)",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "physical_pin": 6,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "buses_used": [],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5 and later",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "model": "Raspberry Pi CM5IO Board and later",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "model": "Raspberry Pi CM4IO Board and earlier (DISP1 only)",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "dsi",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Incompatible with Raspberry Pi 4B and earlier",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "statement": "Incompatible with Raspberry Pi Zero series",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "statement": "Incompatible with Raspberry Pi Keyboard computers",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "statement": "On CM4 Board and earlier only DISP1 supports the 10-inch display",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "statement": "On CM5 IO Board DISP1, two jumpers must be added to J6",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "On CM5 Board and later either DISP0 or DISP1 can be used",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    },
+    {
+     "statement": "Multiple Touch Display 2 supported on Raspberry Pi 5 and later and CM5IO Board and later",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/touch-display-2/about.adoc"
+    }
+   ],
+   "variant_id": "rpi-touch-display-2~2",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

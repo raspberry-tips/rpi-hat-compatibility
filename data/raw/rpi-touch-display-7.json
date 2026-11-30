@@ -1,0 +1,203 @@
+{
+ "board_name": "Raspberry Pi Touch Display (original 7 inch, DSI)",
+ "manufacturer": "Raspberry Pi Ltd",
+ "variants": [
+  {
+   "variant_name": "Raspberry Pi Touch Display 7 inch",
+   "form_factor": {
+    "value": "other",
+    "evidence_type": "stated",
+    "source_url": "https://datasheets.raspberrypi.com/display/7-inch-display-product-brief.pdf"
+   },
+   "mount_position": {
+    "value": "cable-connected",
+    "evidence_type": "stated",
+    "source_url": "https://datasheets.raspberrypi.com/display/7-inch-display-product-brief.pdf"
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+   },
+   "height_or_spacers": {
+    "value": "Four standoffs and four M2.5 screws pre-installed; Pi B+ and later mounts to the back of the display",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+   },
+   "power_requirements": {
+    "value": "200mA at 5 V typical at maximum brightness; powered from Pi GPIO 5V/GND via jumper wires or alternatively a separate micro USB supply",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+   },
+   "device_tree_overlay": {
+    "value": "vc4-kms-dsi-7inch (auto-detected on B+ and later; Compute Modules need dtoverlay=vc4-kms-dsi-7inch or vc4-kms-dsi-7inch,dsi0)",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 4,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    },
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    },
+    {
+     "physical_pin": 6,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c-other",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi B+ and later",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    },
+    {
+     "model": "Raspberry Pi 5 (with 22-way to 15-way FFC)",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    },
+    {
+     "model": "Raspberry Pi Compute Module on IO Board",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    },
+    {
+     "model": "Raspberry Pi A and B (auto-detect must be enabled)",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "dsi",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "No DSI connector, so not for the Pi Zero range or the keyboard computers (Pi 400/500)",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    },
+    {
+     "statement": "Raspberry Pi 5 needs a separately sold 22-way to 15-way FFC",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    },
+    {
+     "statement": "Mounting Raspberry Pi B and earlier requires additional mounting hardware",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    },
+    {
+     "statement": "Do not connect GPIO power when display is powered by micro USB",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    },
+    {
+     "statement": "Compute Modules do not auto-detect the display; overlay in config.txt and jumpers on IO board required",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    },
+    {
+     "statement": "CM1/CM3/CM3+/CM4S on CMIO1/CMIO3 need GPIO 0/1 jumpered to CD1_SDA/CD1_SCL (DSI1) or GPIO 28/29 to CD0_SDA/CD0_SCL (DSI0)",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    },
+    {
+     "statement": "With cmdline.txt rotation, DSI and HDMI share the same rotation value",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Raspberry Pi 5 and Compute Modules support up to two Touch Displays",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    },
+    {
+     "statement": "Detected automatically from the Raspberry Pi B+ onwards",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/raspberrypi/documentation/master/documentation/asciidoc/accessories/display/display_intro.adoc"
+    }
+   ],
+   "variant_id": "rpi-touch-display-7",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

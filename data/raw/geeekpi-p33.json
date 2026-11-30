@@ -1,0 +1,127 @@
+{
+ "board_name": "GeeekPi P33 M.2 NVMe PoE+ HAT (52Pi EP-0241)",
+ "manufacturer": "GeeekPi / 52Pi",
+ "variants": [
+  {
+   "variant_name": "EP-0241",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.52pi.com/index.php?title=EP-0241"
+   },
+   "mount_position": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.52pi.com/index.php?title=EP-0241"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.52pi.com/index.php?title=EP-0241"
+   },
+   "powers_the_pi": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.52pi.com/index.php?title=EP-0241"
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "PoE+ 802.3at input up to 25.5 W; output 5.1 V / 4.5 A; bootloader PSU_MAX_CURRENT=5000 must be set",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.52pi.com/index.php?title=EP-0241"
+   },
+   "device_tree_overlay": {
+    "value": "dtparam=pciex1 (optional dtparam=pciex1_gen=3); EEPROM PCIE_PROBE=1, BOOT_ORDER=0xf416 for NVMe boot",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.52pi.com/index.php?title=EP-0241"
+   },
+   "header_pins": [],
+   "buses_used": [
+    {
+     "bus": "other",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.52pi.com/index.php?title=EP-0241"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.52pi.com/index.php?title=EP-0241"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.52pi.com/index.php?title=EP-0241"
+    },
+    {
+     "connector": "ethernet",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.52pi.com/index.php?title=EP-0241"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "No second power supply on the USB-C port while the Pi runs on PoE+",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.52pi.com/index.php?title=EP-0241"
+    },
+    {
+     "statement": "Bootloader must be configured with PSU_MAX_CURRENT=5000 so the Pi recognizes the high-amp supply",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.52pi.com/index.php?title=EP-0241"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Specifically designed for the Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.52pi.com/index.php?title=EP-0241"
+    }
+   ],
+   "variant_id": "geeekpi-p33",
+   "source_mentions": {
+    "pcie": true,
+    "fan": false,
+    "poe": true,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

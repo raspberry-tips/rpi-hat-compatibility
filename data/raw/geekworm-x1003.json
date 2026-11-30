@@ -1,0 +1,153 @@
+{
+ "board_name": "Geekworm X1003",
+ "manufacturer": "Geekworm",
+ "variants": [
+  {
+   "variant_name": "X1003 V1.3",
+   "form_factor": {
+    "value": "other",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1003"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1003"
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1003"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Fixed to the official Active Cooler with one M2x13mm screw",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1003"
+   },
+   "power_requirements": {
+    "value": "5 VDC ±5% via FFC & GPIO pin header; FFC cable 5V/1A rated, max 5W; SSD supply 3.3V max 3.5A",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1003"
+   },
+   "device_tree_overlay": {
+    "value": "PCIe must be enabled in /boot/firmware/config.txt; optional dtparam=pciex1_gen=3 to force Gen3",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1003"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO power supply",
+     "function": "power-5v",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1003"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "other",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1003"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1003"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1003"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1003"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "To install in the official Pi 5 case, the fan layer on top of the enclosure must be removed",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1003"
+    },
+    {
+     "statement": "Possible conflict between camera cable and PIP board installation",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1003"
+    },
+    {
+     "statement": "NVMe only: M.2 SATA, PCIe AHCI and other non-NVMe M.2 devices don't work",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1003"
+    },
+    {
+     "statement": "PCIe needs the Debian 12-based Raspberry Pi OS or newer; the Debian 11-based release doesn't support it",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1003"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Fits together with the official Pi 5 Active Cooler or the H501, and inside the official Pi 5 case",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1003"
+    },
+    {
+     "statement": "Matching cooler: Official Cooler / H501 / H510 only; matching case P579 / P425",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1003"
+    }
+   ],
+   "variant_id": "geekworm-x1003",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": true,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

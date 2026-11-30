@@ -1,0 +1,295 @@
+{
+ "board_name": "2-CH CAN HAT",
+ "manufacturer": "Waveshare",
+ "variants": [
+  {
+   "variant_name": "2-CH CAN HAT (MCP2515 + SN65HVD230/SI65HVD230)",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://files.waveshare.com/upload/1/15/2-CH-CAN-HAT-Schematic.pdf"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "On Pi 2B/3B/4B a booster header (2x20PIN female header, included) and nylon posts are needed to raise the board so the CAN terminal does not touch the HDMI port.",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+   },
+   "power_requirements": {
+    "value": "5V operating voltage; logic level 3.3V/5V selected by jumper (set to 3.3V for Raspberry Pi)",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+   },
+   "device_tree_overlay": {
+    "value": "dtparam=spi=on; dtoverlay=mcp2515-can1,oscillator=16000000,interrupt=25; dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=23",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "physical_pin": 4,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "physical_pin": 6,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "physical_pin": 21,
+     "bcm_gpio": 9,
+     "wiringpi_pin": 13,
+     "signal_label": "MISO",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "physical_pin": 19,
+     "bcm_gpio": 10,
+     "wiringpi_pin": 12,
+     "signal_label": "MOSI",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "physical_pin": 23,
+     "bcm_gpio": 11,
+     "wiringpi_pin": 14,
+     "signal_label": "SCK",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "physical_pin": 24,
+     "bcm_gpio": 8,
+     "wiringpi_pin": 10,
+     "signal_label": "CS_0",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "physical_pin": 26,
+     "bcm_gpio": 7,
+     "wiringpi_pin": 11,
+     "signal_label": "CS_1",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "physical_pin": 16,
+     "bcm_gpio": 23,
+     "wiringpi_pin": 6,
+     "signal_label": "INT_0",
+     "function": "gpio-input",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "physical_pin": 15,
+     "bcm_gpio": 22,
+     "wiringpi_pin": 5,
+     "signal_label": "INT_0 (alt)",
+     "function": "gpio-input",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "physical_pin": 22,
+     "bcm_gpio": 25,
+     "wiringpi_pin": 4,
+     "signal_label": "INT_1",
+     "function": "gpio-input",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "physical_pin": 18,
+     "bcm_gpio": 24,
+     "wiringpi_pin": 3,
+     "signal_label": "INT_1 (alt)",
+     "function": "gpio-input",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "spi0",
+     "chip_select": "CE0",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "bus": "spi0",
+     "chip_select": "CE1",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi Zero",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "model": "Raspberry Pi Zero W",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "model": "Raspberry Pi Zero WH",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "model": "Raspberry Pi 2B",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "model": "Raspberry Pi 3B",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "model": "Raspberry Pi 3B+",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "model": "Raspberry Pi 4B",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Only one 2-CH CAN HAT per Pi: two of them clash in interfaces and drivers",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "statement": "On Pi 2B/3B/4B the CAN terminal can short against the HDMI port; a booster header and nylon posts are required.",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    },
+    {
+     "statement": "SPI must not be occupied by other devices.",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Can sit in a stack together with the 2-CH CAN HAT",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2-CH_CAN_HAT"
+    }
+   ],
+   "variant_id": "waveshare-2ch-can-hat",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": true
+   }
+  }
+ ]
+}

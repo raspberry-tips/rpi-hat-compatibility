@@ -1,0 +1,150 @@
+{
+ "board_name": "Argon ONE V3 M.2 NVMe Case",
+ "manufacturer": "Argon 40",
+ "variants": [
+  {
+   "variant_name": "Argon ONE V3 M.2 NVMe Case",
+   "form_factor": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "mount_position": {
+    "value": "inside-case",
+    "evidence_type": "research",
+    "source_url": "https://web.archive.org/web/2025/https://argon40.com/products/argon-one-v3-m-2-nvme-case"
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "stated",
+    "source_url": "https://argon40.com/products/argon-one-v3-m-2-nvme-case"
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "research",
+    "source_url": "https://web.archive.org/web/2025/https://argon40.com/products/argon-one-v3-m-2-nvme-case"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": -1,
+     "signal_label": "BCM 4",
+     "function": "gpio",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 14,
+     "wiringpi_pin": -1,
+     "signal_label": "BCM 14",
+     "function": "uart",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 22,
+     "wiringpi_pin": -1,
+     "signal_label": "BCM 22",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 23,
+     "wiringpi_pin": -1,
+     "signal_label": "BCM 23",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2s",
+     "chip_select": "",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://argon40.com/products/argon-one-v3-m-2-nvme-case"
+    },
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x1a",
+     "device": "Argon case MCU (fan, power control)",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://download.argon40.com/scripts/argonregister.py"
+    }
+   ],
+   "compatible_pi_models": [],
+   "other_connectors_used": [],
+   "stated_incompatibilities": [],
+   "stated_compatibilities": [],
+   "variant_id": "argon-one-v3-m2",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": true,
+    "i2s": true,
+    "uart0": true
+   }
+  }
+ ]
+}

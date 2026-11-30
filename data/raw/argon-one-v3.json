@@ -1,0 +1,143 @@
+{
+ "board_name": "Argon ONE V3 Case (Raspberry Pi 5, without M.2)",
+ "manufacturer": "Argon40",
+ "variants": [
+  {
+   "variant_name": "Argon ONE V3 (no M.2)",
+   "form_factor": {
+    "value": "case-with-boards",
+    "evidence_type": "stated",
+    "source_url": "https://github.com/Argon40Tech/Argon-ONE-i2c-Codes"
+   },
+   "mount_position": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "stated",
+    "source_url": "https://argon40.com/products/argon-one-v3-case-for-raspberry-pi-5"
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://github.com/Argon40Tech/Argon-ONE-i2c-Codes"
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": -1,
+     "signal_label": "BCM 4",
+     "function": "gpio",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 14,
+     "wiringpi_pin": -1,
+     "signal_label": "BCM 14",
+     "function": "uart",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 22,
+     "wiringpi_pin": -1,
+     "signal_label": "BCM 22",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 23,
+     "wiringpi_pin": -1,
+     "signal_label": "BCM 23",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x1a",
+     "device": "Argon case MCU (fan, power control)",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://download.argon40.com/scripts/argonregister.py"
+    }
+   ],
+   "compatible_pi_models": [],
+   "other_connectors_used": [],
+   "stated_incompatibilities": [],
+   "stated_compatibilities": [],
+   "variant_id": "argon-one-v3",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": false,
+    "i2s": true,
+    "uart0": true
+   }
+  }
+ ]
+}

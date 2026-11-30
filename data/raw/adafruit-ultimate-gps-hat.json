@@ -1,0 +1,230 @@
+{
+ "board_name": "Adafruit Ultimate GPS HAT for Raspberry Pi (Mini Kit, Product ID 2324)",
+ "manufacturer": "Adafruit",
+ "variants": [
+  {
+   "variant_name": "Adafruit Ultimate GPS HAT (PID 2324)",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ultimate-gps-hat-for-raspberry-pi.pdf"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ultimate-gps-hat-for-raspberry-pi.pdf"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": true,
+    "evidence_type": "research",
+    "source_url": "https://www.adafruit.com/product/2324"
+   },
+   "hat_eeprom": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://learn.adafruit.com/adafruit-ultimate-gps-hat-for-raspberry-pi/pinouts"
+   },
+   "hat_plus_class": {
+    "value": "legacy-hat",
+    "evidence_type": "stated",
+    "source_url": "https://learn.adafruit.com/adafruit-ultimate-gps-hat-for-raspberry-pi/pinouts"
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "65mm x 56mm x 7mm with components. Newer module is 4 mm taller. Won't fit most close-fitting cases.",
+    "evidence_type": "stated",
+    "source_url": "https://www.adafruit.com/product/2324"
+   },
+   "power_requirements": {
+    "value": "About 20mA for the GPS module (original PA6H). The PA1616D revision has higher power consumption.",
+    "evidence_type": "stated",
+    "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ultimate-gps-hat-for-raspberry-pi.pdf"
+   },
+   "device_tree_overlay": {
+    "value": "No overlay named. Setup requires disabling the serial console via raspi-config.",
+    "evidence_type": "stated",
+    "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ultimate-gps-hat-for-raspberry-pi.pdf"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "TXD",
+     "function": "uart",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-ultimate-gps-hat-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "RXD",
+     "function": "uart",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-ultimate-gps-hat-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO#4 (PPS)",
+     "function": "gpio-input",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-ultimate-gps-hat-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "EEDATA",
+     "function": "id-eeprom",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-ultimate-gps-hat-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "EECLK",
+     "function": "id-eeprom",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-ultimate-gps-hat-for-raspberry-pi/pinouts"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "uart0",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ultimate-gps-hat-for-raspberry-pi.pdf"
+    },
+    {
+     "bus": "i2c0-id",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-ultimate-gps-hat-for-raspberry-pi/pinouts"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 3",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2324"
+    },
+    {
+     "model": "Raspberry Pi Zero",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2324"
+    },
+    {
+     "model": "Raspberry Pi A+",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2324"
+    },
+    {
+     "model": "Raspberry Pi B+",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2324"
+    },
+    {
+     "model": "Raspberry Pi 2",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2324"
+    },
+    {
+     "model": "Raspberry Pi 4",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2324"
+    },
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2324"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ultimate-gps-hat-for-raspberry-pi.pdf"
+    },
+    {
+     "connector": "rtc-battery",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ultimate-gps-hat-for-raspberry-pi.pdf"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Early Pi models with a 26-pin header and bare Compute Module boards are not compatible",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ultimate-gps-hat-for-raspberry-pi.pdf"
+    },
+    {
+     "statement": "Cannot use the RX/TX serial console (console cable) together with this HAT",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-ultimate-gps-hat-for-raspberry-pi/overview"
+    },
+    {
+     "statement": "Pi + HAT won't fit in most close-fitting Pi cases, even with a low-profile header",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ultimate-gps-hat-for-raspberry-pi.pdf"
+    },
+    {
+     "statement": "PA1616D module revision changed antenna query commands, so existing software may need updating",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2324"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Works with Raspberry Pi boards with the 40-pin GPIO HAT header",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ultimate-gps-hat-for-raspberry-pi.pdf"
+    },
+    {
+     "statement": "With a stacking header, another HAT or GPIO cable can be plugged on top",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ultimate-gps-hat-for-raspberry-pi.pdf"
+    }
+   ],
+   "variant_id": "adafruit-ultimate-gps-hat",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": true
+   }
+  }
+ ]
+}

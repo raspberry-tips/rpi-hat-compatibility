@@ -1,0 +1,302 @@
+{
+ "board_name": "Pimoroni Display HAT Mini",
+ "manufacturer": "Pimoroni",
+ "variants": [
+  {
+   "variant_name": "Display HAT Mini (PIM589)",
+   "form_factor": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "research",
+    "source_url": "https://shop.pimoroni.com/products/display-hat-mini"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": true,
+    "evidence_type": "research",
+    "source_url": "https://shop.pimoroni.com/products/display-hat-mini"
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/display_mini_hat_schematic.pdf?v=1635342066"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "device_tree_overlay": {
+    "value": "SPI interface must be enabled (sudo raspi-config nonint do_spi 0); no specific overlay named",
+    "evidence_type": "stated",
+    "source_url": "https://github.com/pimoroni/displayhatmini-python"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "3V3",
+     "function": "power-3v3",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "unknown",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 2,
+     "wiringpi_pin": -1,
+     "signal_label": "PI_SDA",
+     "function": "i2c",
+     "usage": "optional",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 3,
+     "wiringpi_pin": -1,
+     "signal_label": "PI_SCL",
+     "function": "i2c",
+     "usage": "optional",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": -1,
+     "signal_label": "I2C_INT",
+     "function": "gpio-input",
+     "usage": "optional",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 17,
+     "wiringpi_pin": -1,
+     "signal_label": "LED_R",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/display_mini_hat_schematic.pdf?v=1635342066"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 27,
+     "wiringpi_pin": -1,
+     "signal_label": "LED_G",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/display_mini_hat_schematic.pdf?v=1635342066"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 22,
+     "wiringpi_pin": -1,
+     "signal_label": "LED_B",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/display_mini_hat_schematic.pdf?v=1635342066"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "LCD_MOSI",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/display_mini_hat_schematic.pdf?v=1635342066"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 11,
+     "wiringpi_pin": -1,
+     "signal_label": "LCD_SCLK",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/display_mini_hat_schematic.pdf?v=1635342066"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 9,
+     "wiringpi_pin": -1,
+     "signal_label": "LCD_DC",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/display_mini_hat_schematic.pdf?v=1635342066"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 7,
+     "wiringpi_pin": -1,
+     "signal_label": "LCD_CS",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/display_mini_hat_schematic.pdf?v=1635342066"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 25,
+     "wiringpi_pin": -1,
+     "signal_label": "LCD_TE",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/display_mini_hat_schematic.pdf?v=1635342066"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 13,
+     "wiringpi_pin": -1,
+     "signal_label": "BL_EN",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/display_mini_hat_schematic.pdf?v=1635342066"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 5,
+     "wiringpi_pin": -1,
+     "signal_label": "SWA",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 6,
+     "wiringpi_pin": -1,
+     "signal_label": "SWB",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/display_mini_hat_schematic.pdf?v=1635342066"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 16,
+     "wiringpi_pin": -1,
+     "signal_label": "SWX",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 24,
+     "wiringpi_pin": -1,
+     "signal_label": "SWY",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "spi0",
+     "chip_select": "CE1",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "optional",
+     "evidence_type": "research",
+     "source_url": ""
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/display_mini_hat_schematic.pdf?v=1635342066"
+    }
+   ],
+   "stated_incompatibilities": [],
+   "stated_compatibilities": [],
+   "variant_id": "pimoroni-display-hat-mini",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "board_name": "Raspberry Pi PoE+ HAT",
+ "manufacturer": "Raspberry Pi Ltd",
+ "variants": [
+  {
+   "variant_name": "Raspberry Pi PoE+ HAT",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://pip.raspberrypi.com/documents/RP-008321-DS-poe-plus-hat-product-brief.pdf"
+   },
+   "mount_position": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://pip.raspberrypi.com/documents/RP-008321-DS-poe-plus-hat-product-brief.pdf"
+   },
+   "powers_the_pi": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://pip.raspberrypi.com/documents/RP-008321-DS-poe-plus-hat-product-brief.pdf"
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "IEEE 802.3at-2009 PoE, input 37–57 V DC, Class 4 device; output 5 V DC/4 A",
+    "evidence_type": "stated",
+    "source_url": "https://pip.raspberrypi.com/documents/RP-008321-DS-poe-plus-hat-product-brief.pdf"
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [],
+   "buses_used": [
+    {
+     "bus": "i2c0-id",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/raspberrypi/linux/blob/rpi-6.12.y/arch/arm/boot/dts/overlays/rpi-poe-overlay.dts"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 3B+",
+     "evidence_type": "stated",
+     "source_url": "https://pip.raspberrypi.com/documents/RP-008321-DS-poe-plus-hat-product-brief.pdf"
+    },
+    {
+     "model": "Raspberry Pi 4",
+     "evidence_type": "stated",
+     "source_url": "https://pip.raspberrypi.com/documents/RP-008321-DS-poe-plus-hat-product-brief.pdf"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "ethernet",
+     "evidence_type": "stated",
+     "source_url": "https://pip.raspberrypi.com/documents/RP-008321-DS-poe-plus-hat-product-brief.pdf"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://pip.raspberrypi.com/documents/RP-008321-DS-poe-plus-hat-product-brief.pdf"
+    }
+   ],
+   "stated_incompatibilities": [],
+   "stated_compatibilities": [],
+   "no_gpio_signals": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://github.com/raspberrypi/linux/blob/rpi-6.12.y/arch/arm/boot/dts/overlays/rpi-poe-plus-overlay.dts"
+   },
+   "variant_id": "rpi-poe-plus-hat",
+   "source_mentions": {
+    "pcie": false,
+    "fan": true,
+    "poe": true,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

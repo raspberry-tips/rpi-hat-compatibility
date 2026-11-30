@@ -1,0 +1,218 @@
+{
+ "board_name": "Adafruit I2S 3W Stereo Speaker Bonnet for Raspberry Pi",
+ "manufacturer": "Adafruit",
+ "variants": [
+  {
+   "variant_name": "Speaker Bonnet (Product ID 3346)",
+   "form_factor": {
+    "value": "pHAT",
+    "evidence_type": "stated",
+    "source_url": "https://www.adafruit.com/product/3346"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-speaker-bonnet-for-raspberry-pi.pdf"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": true,
+    "evidence_type": "research",
+    "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-speaker-bonnet-for-raspberry-pi.pdf"
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://github.com/adafruit/Adafruit-Stereo-Speaker-Bonnet-PCB"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "65.0mm x 30.0mm x 7.2mm",
+    "evidence_type": "stated",
+    "source_url": "https://www.adafruit.com/product/3346"
+   },
+   "power_requirements": {
+    "value": "Can draw over 1.5 A with 3W speakers; good 5V supply (2.4A recommended) for the Pi",
+    "evidence_type": "stated",
+    "source_url": "https://learn.adafruit.com/adafruit-speaker-bonnet-for-raspberry-pi/pinouts"
+   },
+   "device_tree_overlay": {
+    "value": "Installer adds a device tree entry to /boot/config.txt (overlay name not stated in text)",
+    "evidence_type": "stated",
+    "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-speaker-bonnet-for-raspberry-pi.pdf"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 18,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO18",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-speaker-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 19,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO19",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-speaker-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 21,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO21",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-speaker-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-speaker-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "3V",
+     "function": "power-3v3",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-speaker-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-speaker-bonnet-for-raspberry-pi/pinouts"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2s",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3346"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi A+",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3346"
+    },
+    {
+     "model": "Raspberry Pi B+",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3346"
+    },
+    {
+     "model": "Raspberry Pi Zero",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3346"
+    },
+    {
+     "model": "Raspberry Pi 2",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3346"
+    },
+    {
+     "model": "Raspberry Pi 3",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3346"
+    },
+    {
+     "model": "Raspberry Pi 4",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3346"
+    },
+    {
+     "model": "any Raspberry Pi with a 2x20 header (generic statement, Pi 5 not named)",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3346"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-speaker-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-speaker-bonnet-for-raspberry-pi/pinouts"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Linux kernel does not support mono audio out of I2S; mono files need conversion to stereo",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-speaker-bonnet-for-raspberry-pi.pdf"
+    },
+    {
+     "statement": "2017-11-2 Raspbian PIXEL has no software volume; use Raspbian Lite as workaround",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-speaker-bonnet-for-raspberry-pi.pdf"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Tested with Raspbian and Retropie",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3346"
+    }
+   ],
+   "variant_id": "adafruit-speaker-bonnet",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": true,
+    "uart0": false
+   }
+  }
+ ]
+}

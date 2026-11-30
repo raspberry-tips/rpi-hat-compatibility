@@ -1,0 +1,510 @@
+{
+ "board_name": "RAK6421 WisMesh Pi HAT (RAK6421 WisBlock Pi HAT)",
+ "manufacturer": "RAKwireless",
+ "variants": [
+  {
+   "variant_name": "RAK6421 (WisMesh / WisHAT, same hardware)",
+   "form_factor": {
+    "value": "HAT+",
+    "evidence_type": "stated",
+    "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/overview/"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/quickstart/"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "yes",
+    "evidence_type": "research",
+    "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/overview/"
+   },
+   "height_or_spacers": {
+    "value": "Spacers are used between the boards; no height is given",
+    "evidence_type": "stated",
+    "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/quickstart/"
+   },
+   "power_requirements": {
+    "value": "5 V from the Raspberry Pi header (4.9-5.1 V). The board generates 3V3 and VBAT (4.17 V) for the modules from 5 V.",
+    "evidence_type": "stated",
+    "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+   },
+   "device_tree_overlay": {
+    "value": "No board overlay is named. For HAT EEPROM detection on your own image, add dtparam=i2c_vc=on and dtoverlay=i2c0 to config.txt. Own measurement on a Pi 5: no HAT EEPROM in the device tree.",
+    "evidence_type": "stated",
+    "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/quickstart/"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 0,
+     "wiringpi_pin": -1,
+     "signal_label": "ID_SD",
+     "function": "id-eeprom",
+     "usage": "always",
+     "evidence_type": "measurement",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 1,
+     "wiringpi_pin": -1,
+     "signal_label": "ID_SC",
+     "function": "id-eeprom",
+     "usage": "always",
+     "evidence_type": "measurement",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 2,
+     "wiringpi_pin": -1,
+     "signal_label": "SDA1",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "measurement",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 3,
+     "wiringpi_pin": -1,
+     "signal_label": "SCL1",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "measurement",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": -1,
+     "signal_label": "IO4 (J8 pin 2)",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 5,
+     "wiringpi_pin": -1,
+     "signal_label": "IO5 (J8 pin 3)",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 6,
+     "wiringpi_pin": -1,
+     "signal_label": "Sensor slot A pin 12",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 7,
+     "wiringpi_pin": -1,
+     "signal_label": "CS1 / CE1",
+     "function": "spi",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/meshtastic/firmware/develop/bin/config.d/lora-RAK6421-13300-slot2.yaml"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 8,
+     "wiringpi_pin": -1,
+     "signal_label": "CS0 / CE0",
+     "function": "spi",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/meshtastic/firmware/develop/bin/config.d/lora-RAK6421-13300-slot1.yaml"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 9,
+     "wiringpi_pin": -1,
+     "signal_label": "MISO",
+     "function": "spi",
+     "usage": "optional",
+     "evidence_type": "measurement",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "MOSI",
+     "function": "spi",
+     "usage": "optional",
+     "evidence_type": "measurement",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 11,
+     "wiringpi_pin": -1,
+     "signal_label": "SCLK",
+     "function": "spi",
+     "usage": "optional",
+     "evidence_type": "measurement",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 12,
+     "wiringpi_pin": -1,
+     "signal_label": "IO slot 1 pin 30 / sensor slot A pin 10",
+     "function": "gpio-output",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/meshtastic/firmware/develop/bin/config.d/lora-RAK6421-13300-slot1.yaml"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 13,
+     "wiringpi_pin": -1,
+     "signal_label": "IO slot 1 pin 31 / sensor slot B pin 12",
+     "function": "gpio-output",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/meshtastic/firmware/develop/bin/config.d/lora-RAK6421-13300-slot1.yaml"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "TXD0",
+     "function": "uart",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "RXD0",
+     "function": "uart",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 16,
+     "wiringpi_pin": -1,
+     "signal_label": "IO slot 1 pin 32 / sensor slot B pin 10",
+     "function": "gpio-output",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/meshtastic/firmware/develop/bin/config.d/lora-RAK6421-13300-slot1.yaml"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 17,
+     "wiringpi_pin": -1,
+     "signal_label": "IO slot 1 pin 29",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 18,
+     "wiringpi_pin": -1,
+     "signal_label": "IO slot 1 pin 38",
+     "function": "gpio-input",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/meshtastic/firmware/develop/bin/config.d/lora-RAK6421-13300-slot2.yaml"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 19,
+     "wiringpi_pin": -1,
+     "signal_label": "IO slot 1 pin 37",
+     "function": "gpio-input",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/meshtastic/firmware/develop/bin/config.d/lora-RAK6421-13300-slot2.yaml"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 21,
+     "wiringpi_pin": -1,
+     "signal_label": "Sensor slot C pin 12",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 22,
+     "wiringpi_pin": -1,
+     "signal_label": "IO slot 2 pin 38 / sensor slot C pin 10",
+     "function": "gpio-input",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/meshtastic/firmware/develop/bin/config.d/lora-RAK6421-13300-slot1.yaml"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 23,
+     "wiringpi_pin": -1,
+     "signal_label": "IO slot 2 pin 31 / sensor slot D pin 12",
+     "function": "gpio-output",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/meshtastic/firmware/develop/bin/config.d/lora-RAK6421-13300-slot2.yaml"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 24,
+     "wiringpi_pin": -1,
+     "signal_label": "IO slot 2 pins 32/37 / sensor slot D pin 10",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/meshtastic/firmware/develop/bin/config.d/lora-RAK6421-13300-slot1.yaml"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 25,
+     "wiringpi_pin": -1,
+     "signal_label": "IO slot 2 pin 29",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 26,
+     "wiringpi_pin": -1,
+     "signal_label": "IO slot 2 pin 30",
+     "function": "gpio-output",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 27,
+     "wiringpi_pin": -1,
+     "signal_label": "IO slot 1 and 2 pin 13",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "bus": "i2c0-id",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-station/eeprom-flashing-guide/"
+    },
+    {
+     "bus": "spi0",
+     "chip_select": "CE0",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/meshtastic/firmware/develop/bin/config.d/lora-RAK6421-13300-slot1.yaml"
+    },
+    {
+     "bus": "spi0",
+     "chip_select": "CE1",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/meshtastic/firmware/develop/bin/config.d/lora-RAK6421-13300-slot2.yaml"
+    },
+    {
+     "bus": "uart0",
+     "chip_select": "",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/quickstart/"
+    },
+    {
+     "bus": "i2s",
+     "chip_select": "",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x48",
+     "device": "SGM58031XMS10G/TR ADC (ADS1115 compatible), onboard",
+     "source_kind": "board-source",
+     "alternative_addresses": [
+      "0x49",
+      "0x4A",
+      "0x4B"
+     ],
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "address": "0x50",
+     "device": "HAT+ ID EEPROM (24c32) on I2C bus 0",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-station/eeprom-flashing-guide/"
+    },
+    {
+     "address": "0x76",
+     "device": "RAK1906 (BME680) optional WisBlock module on I2C1",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/quickstart/"
+    },
+    {
+     "address": "0x70",
+     "device": "RAK1901 (SHTC3) optional WisBlock module on I2C1",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/quickstart/"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 4",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/overview/"
+    },
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/overview/"
+    },
+    {
+     "model": "Raspberry Pi Zero 2W",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "A long sensor module in slot C blocks slot D",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/wishat/rak6421-wisblock-pi-hat/datasheet/"
+    },
+    {
+     "statement": "On your own image the HAT EEPROM is only detected after enabling I2C-0 in config.txt",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/quickstart/"
+    },
+    {
+     "statement": "RAK12037 CO2 module works in IO slot 1 only; meshtasticd support is still a PR",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/quickstart/"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Works with RAK13300 and RAK13302 LoRa radios in IO slots 1 and 2 (meshtasticd)",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/quickstart/"
+    },
+    {
+     "statement": "No separate WisBlock baseboard is needed",
+     "evidence_type": "stated",
+     "source_url": "https://docs.rakwireless.com/product-categories/meshtastic/wismesh-rak6421-pi-hat/overview/"
+    }
+   ],
+   "variant_id": "rak-wismesh-pi-hat",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": true,
+    "uart0": true
+   }
+  }
+ ]
+}

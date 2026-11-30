@@ -1,0 +1,212 @@
+{
+ "board_name": "Geekworm X1200 UPS (Raspberry Pi 5)",
+ "manufacturer": "Geekworm",
+ "variants": [
+  {
+   "variant_name": "X1200 (V1.2)",
+   "form_factor": {
+    "value": "bottom-board",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1200"
+   },
+   "mount_position": {
+    "value": "below-pi",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1200"
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1200"
+   },
+   "height_or_spacers": {
+    "value": "PCB 85mm x 56mm; ships with 4 CM2.5 screws; stack height not stated",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1200"
+   },
+   "power_requirements": {
+    "value": "5V 5A input via the X1200's USB-C; UPS output 5.1V max 5A. Do not power the Pi through its own USB-C. Supplier recommends EEPROM PSU_MAX_CURRENT=5000 and POWER_OFF_ON_HALT=1.",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1200"
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [
+    {
+     "physical_pin": 3,
+     "bcm_gpio": 2,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO2 / I2C-SDA",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200_Hardware"
+    },
+    {
+     "physical_pin": 5,
+     "bcm_gpio": 3,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO3 / I2C-SCL",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200_Hardware"
+    },
+    {
+     "physical_pin": 31,
+     "bcm_gpio": 6,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO6",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200_Hardware"
+    },
+    {
+     "physical_pin": 36,
+     "bcm_gpio": 16,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO16",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200_Hardware"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x36",
+     "device": "MAX17040G+ fuel gauge",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200_Hardware"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5 Model B",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "pogo-pins",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200"
+    },
+    {
+     "connector": "usb",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Do not power the Raspberry Pi 5 through its own USB-C socket while using the X1200.",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200"
+    },
+    {
+     "statement": "The UPS turns itself off within 3 seconds if it does not detect the RPi 5.",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200"
+    },
+    {
+     "statement": "The 'not capable of supplying 5A' warning requires the workaround PSU_MAX_CURRENT=5000 in the Pi EEPROM.",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200"
+    },
+    {
+     "statement": "GPIO6/GPIO16 can conflict with other accessories.",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X120X_Software"
+    },
+    {
+     "statement": "Pi header pin leads protruding underneath can block pogo-pin contact; they must be cleared.",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200_Hardware"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Matching Geekworm NVMe boards: X1000, X1001, X1003, X1004, X1012 and X1015",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200"
+    },
+    {
+     "statement": "X1200-C1 case fits the Pi 5 + X1200 with the active cooler and PIP NVMe shields on top of the Pi 5.",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200"
+    },
+    {
+     "statement": "HATs can be used on top alongside the bottom-mounted X1200.",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200"
+    },
+    {
+     "statement": "Recommended accessories: G341 and K182 GPIO extenders.",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1200"
+    }
+   ],
+   "variant_id": "geekworm-x1200",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": true,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

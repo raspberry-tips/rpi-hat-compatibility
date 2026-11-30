@@ -1,0 +1,124 @@
+{
+ "board_name": "Pimoroni NVMe Base",
+ "manufacturer": "Pimoroni",
+ "variants": [
+  {
+   "variant_name": "NVMe Base",
+   "form_factor": {
+    "value": "bottom-board",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base"
+   },
+   "mount_position": {
+    "value": "below-pi",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base"
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Four standoffs space the board from the Pi 5; long screws supplied for use with a HAT on top, short screws otherwise",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base"
+   },
+   "power_requirements": {
+    "value": "Guide lists a 27W power supply among required items (for the Pi 5 setup)",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base"
+   },
+   "device_tree_overlay": {
+    "value": "No overlay required; optional unsupported Gen 3 speed via dtparam=pciex1_gen=3 in config.txt",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base"
+   },
+   "header_pins": [],
+   "buses_used": [],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "SATA M.2 SSDs are not compatible; only NVMe M.2 drives",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base"
+    },
+    {
+     "statement": "Gen 3 speed mode is not officially supported, experimental and only works on Raspberry Pi OS",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "A HAT can be used on top of the Pi 5 when mounted on the NVMe Base, using the supplied long screws",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base"
+    },
+    {
+     "statement": "Runs at PCIe Gen 2 x1 officially; experimental Gen 3 x1 possible with careful drive selection",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base"
+    }
+   ],
+   "variant_id": "pimoroni-nvme-base",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

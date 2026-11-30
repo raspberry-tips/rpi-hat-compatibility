@@ -1,0 +1,365 @@
+{
+ "board_name": "Pimoroni Enviro+ (Enviro + Air Quality, PIM458)",
+ "manufacturer": "Pimoroni",
+ "variants": [
+  {
+   "variant_name": "Enviro+ (PIM458)",
+   "form_factor": {
+    "value": "pHAT",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/article/getting-started-with-enviro-plus"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/article/getting-started-with-enviro-plus"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+   },
+   "height_or_spacers": {
+    "value": "10mm M2.5 standoffs suggested for Pi Zero W",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/article/getting-started-with-enviro-plus"
+   },
+   "power_requirements": {
+    "value": "Powered from Pi 5V and 3V3. An onboard 5V to 3V3 LDO feeds the sensors. The PMS5003 connector draws <100mA at 5V.",
+    "evidence_type": "stated",
+    "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+   },
+   "device_tree_overlay": {
+    "value": "dtoverlay=pi3-miniuart-bt is needed when using the PMS5003 sensor. The install script enables I2C, SPI and UART.",
+    "evidence_type": "stated",
+    "source_url": "https://github.com/pimoroni/enviroplus-python"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "3V3",
+     "function": "power-3v3",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 2,
+     "wiringpi_pin": -1,
+     "signal_label": "SDA",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 3,
+     "wiringpi_pin": -1,
+     "signal_label": "SCL",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": -1,
+     "signal_label": "BCM4",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 14,
+     "wiringpi_pin": -1,
+     "signal_label": "TX",
+     "function": "uart",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 15,
+     "wiringpi_pin": -1,
+     "signal_label": "RX",
+     "function": "uart",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 27,
+     "wiringpi_pin": -1,
+     "signal_label": "PMS_RESET",
+     "function": "gpio-output",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 22,
+     "wiringpi_pin": -1,
+     "signal_label": "PMS_EN",
+     "function": "gpio-output",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 18,
+     "wiringpi_pin": -1,
+     "signal_label": "MIC_BCLK",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 19,
+     "wiringpi_pin": -1,
+     "signal_label": "MIC_LRCLK",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 20,
+     "wiringpi_pin": -1,
+     "signal_label": "MIC_DATA",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 23,
+     "wiringpi_pin": -1,
+     "signal_label": "ADC_ALERT",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 24,
+     "wiringpi_pin": -1,
+     "signal_label": "HEATERS_EN",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "MOSI",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 11,
+     "wiringpi_pin": -1,
+     "signal_label": "SCLK",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 7,
+     "wiringpi_pin": -1,
+     "signal_label": "LCD_CS (CE1)",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-enviro-plus"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 9,
+     "wiringpi_pin": -1,
+     "signal_label": "LCD_DC",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-enviro-plus"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 12,
+     "wiringpi_pin": -1,
+     "signal_label": "LCD_BL_EN",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-enviro-plus"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-enviro-plus"
+    },
+    {
+     "bus": "spi0",
+     "chip_select": "CE1",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-enviro-plus"
+    },
+    {
+     "bus": "i2s",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "bus": "uart0",
+     "chip_select": "",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-enviro-plus"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x49",
+     "device": "ADS1015 ADC",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    },
+    {
+     "address": "0x76",
+     "device": "BME280 temperature/humidity/pressure sensor",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "Any Raspberry Pi with a 40 pin header",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-enviro-plus"
+    },
+    {
+     "model": "Raspberry Pi Zero W / Zero WH",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-enviro-plus"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-enviro-plus"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://cdn.shopify.com/s/files/1/0174/1800/files/enviro_plus_schematic.pdf?v=1666695786"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Hot-plugging the PMS5003 sensor reboots the Pi; connect it before powering on",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-enviro-plus"
+    },
+    {
+     "statement": "Using the PMS5003 requires disabling the serial console and adding dtoverlay=pi3-miniuart-bt",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/enviroplus-python"
+    }
+   ],
+   "stated_compatibilities": [],
+   "variant_id": "pimoroni-enviro-plus",
+   "source_mentions": {
+    "pcie": false,
+    "fan": true,
+    "poe": false,
+    "i2s": true,
+    "uart0": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+ "board_name": "Waveshare 7.5inch e-Paper HAT (V2 and B)",
+ "manufacturer": "Waveshare",
+ "variants": [
+  {
+   "variant_name": "7.5inch e-Paper HAT (black/white, V2; V1 640x384)",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "unknown; driver board outline 65.0mm x 30.2mm",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+   },
+   "power_requirements": {
+    "value": "3.3V / 5V; refresh power 26.4mW typ.; standby <0.01uA",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+   },
+   "device_tree_overlay": {
+    "value": "dtparam=spi=on (SPI enabled via raspi-config)",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 19,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "DIN (MOSI)",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 23,
+     "bcm_gpio": 11,
+     "wiringpi_pin": -1,
+     "signal_label": "CLK (SCLK)",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 24,
+     "bcm_gpio": 8,
+     "wiringpi_pin": -1,
+     "signal_label": "CS (CE0)",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 22,
+     "bcm_gpio": 25,
+     "wiringpi_pin": -1,
+     "signal_label": "DC",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 11,
+     "bcm_gpio": 17,
+     "wiringpi_pin": -1,
+     "signal_label": "RST",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 18,
+     "bcm_gpio": 24,
+     "wiringpi_pin": -1,
+     "signal_label": "BUSY",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 12,
+     "bcm_gpio": 18,
+     "wiringpi_pin": -1,
+     "signal_label": "PWR",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V (RPI_5V)",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 4,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V (RPI_5V)",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "VCC 3.3V",
+     "function": "power-3v3",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 6,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://files.waveshare.com/upload/8/87/E-Paper-Driver-HAT-Schematic.pdf"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "spi0",
+     "chip_select": "CE0",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/waveshare/e-Paper/master/RaspberryPi_JetsonNano/python/lib/waveshare_epd/epdconfig.py"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi (40-pin header)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "If SPI0 CE0 (spi0-0) is occupied by another driver in config.txt, demo fails; workaround: remove occupation or change epdconfig.py to 0,1",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "statement": "Old driver board versions only support 3.3V",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Jetson Nano 40-pin header is compatible; module can be inserted directly",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "statement": "Driver board V2.1+ has level conversion supporting 3.3V and 5V",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    }
+   ],
+   "variant_id": "waveshare-epaper-7in5",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": true
+   }
+  },
+  {
+   "variant_name": "7.5inch e-Paper HAT (B) (black/white/red, V2/V3; V1 640x384)",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "unknown; driver board 65mm x 30.2mm",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_(B)_Manual"
+   },
+   "power_requirements": {
+    "value": "3.3V / 5V; refresh power 48mW typ.; standby <0.01uA",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_(B)_Manual"
+   },
+   "device_tree_overlay": {
+    "value": "dtparam=spi=on (SPI enabled via raspi-config)",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 19,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "DIN (MOSI)",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 23,
+     "bcm_gpio": 11,
+     "wiringpi_pin": -1,
+     "signal_label": "CLK (SCLK)",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 24,
+     "bcm_gpio": 8,
+     "wiringpi_pin": -1,
+     "signal_label": "CS (CE0)",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 22,
+     "bcm_gpio": 25,
+     "wiringpi_pin": -1,
+     "signal_label": "DC",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 11,
+     "bcm_gpio": 17,
+     "wiringpi_pin": -1,
+     "signal_label": "RST",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 18,
+     "bcm_gpio": 24,
+     "wiringpi_pin": -1,
+     "signal_label": "BUSY",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 12,
+     "bcm_gpio": 18,
+     "wiringpi_pin": -1,
+     "signal_label": "PWR",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V (RPI_5V)",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 4,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V (RPI_5V)",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "VCC 3.3V",
+     "function": "power-3v3",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 6,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://files.waveshare.com/upload/8/87/E-Paper-Driver-HAT-Schematic.pdf"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "spi0",
+     "chip_select": "CE0",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/waveshare/e-Paper/master/RaspberryPi_JetsonNano/python/lib/waveshare_epd/epdconfig.py"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi (40-pin header)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "If SPI0 CE0 (spi0-0) is occupied by another driver in config.txt, demo fails; workaround: remove occupation or change epdconfig.py to 0,1",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    },
+    {
+     "statement": "Old driver board versions only support 3.3V",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "V3 fully compatible with V2 hardware and interface",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_(B)_Manual"
+    },
+    {
+     "statement": "Jetson Nano 40-pin header is compatible; module can be inserted directly",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/7.5inch_e-Paper_HAT_Manual"
+    }
+   ],
+   "variant_id": "waveshare-epaper-7in5~1",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": true
+   }
+  }
+ ]
+}

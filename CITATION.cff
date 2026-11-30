@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Raspberry Pi HAT compatibility dataset: pins, buses and conflicts of 75 add-on boards"
+authors:
+  - family-names: Schweizer
+    given-names: Philipp
+    affiliation: raspberry.tips
+    orcid: "https://orcid.org/0009-0009-1016-6649"
+license: CC-BY-4.0
+repository-code: "https://github.com/raspberry-tips/rpi-hat-compatibility"
+url: "https://raspberry.tips/en/raspberry-pi-hat-check"
+date-released: 2026-11-30
+abstract: >-
+  GPIO pins, buses, I2C addresses, Pi 5 connectors, mounting and GPIO pass-through of 88 variants of 75
+  Raspberry Pi HATs, cases and add-on boards, with a rules-based conflict check of all 3,814 pairs. Every
+  stated fact records its evidence type and, where possible, the URL of the manufacturer document; facts the
+  manufacturer does not state are kept as unknown.
+keywords:
+  - Raspberry Pi
+  - HAT
+  - GPIO
+  - hardware compatibility
+  - single-board computers
+  - open data

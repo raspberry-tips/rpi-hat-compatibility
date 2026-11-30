@@ -1,0 +1,192 @@
+{
+ "board_name": "Argon ONE V5 Dual M.2 NVMe Case for Raspberry Pi 5 (ARG-ONE-V5-DUAL, A24-006-AR-V5-NVME-DUO)",
+ "manufacturer": "Argon 40 Technologies",
+ "variants": [
+  {
+   "variant_name": "Argon ONE V5 Dual M.2 NVMe Case (A24-006-AR-V5-NVME-DUO)",
+   "form_factor": {
+    "value": "case-with-boards",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Argon40Tech/argon-datasheets/main/datasheets/ARG-ONE-V5-DUAL/ARG-ONE-V5-DUAL-datasheet.pdf"
+   },
+   "mount_position": {
+    "value": "inside-case",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Argon40Tech/argon-datasheets/main/datasheets/ARG-ONE-V5-DUAL/ARG-ONE-V5-DUAL-datasheet.pdf"
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": true,
+    "evidence_type": "stated",
+    "source_url": "https://argon40.com/en-de/products/argon-one-v5-case-for-raspberry-pi-5"
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Argon40Tech/argon-datasheets/main/datasheets/ARG-ONE-V5-DUAL/ARG-ONE-V5-DUAL-datasheet.pdf"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Case dimensions 10 x 3.6 x 16.7 cm",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Argon40Tech/argon-datasheets/main/datasheets/ARG-ONE-V5-DUAL/ARG-ONE-V5-DUAL-datasheet.pdf"
+   },
+   "power_requirements": {
+    "value": "minimum PSU 5V/3A (15W) (stated in the single-NVMe Argon ONE V5 datasheet, not confirmed for the dual version)",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Argon40Tech/argon-datasheets/main/datasheets/ARG-ONE-V5-NVME/ARG-ONE-V5-NVME-datasheet.pdf"
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": -1,
+     "signal_label": "Power button / shutdown line",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Argon40Tech/Argon40case/HEAD/src/scripts/argonpowerbutton-libgpiod.py"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 27,
+     "wiringpi_pin": -1,
+     "signal_label": "Lid monitor",
+     "function": "gpio-input",
+     "usage": "unknown",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Argon40Tech/Argon40case/HEAD/src/scripts/argonpowerbutton-libgpiod.py"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 14,
+     "wiringpi_pin": -1,
+     "signal_label": "BCM 14",
+     "function": "uart",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 22,
+     "wiringpi_pin": -1,
+     "signal_label": "BCM 22",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 23,
+     "wiringpi_pin": -1,
+     "signal_label": "BCM 23",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Argon40Tech/Argon40case/blob/master/README.md"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x1a",
+     "device": "Argon case MCU (fan, power control)",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://download.argon40.com/scripts/argonregister.py"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "research",
+     "source_url": ""
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "hdmi",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Argon40Tech/argon-datasheets/main/datasheets/ARG-ONE-V5-NVME/ARG-ONE-V5-NVME-datasheet.pdf"
+    },
+    {
+     "connector": "usb",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Argon40Tech/argon-datasheets/main/datasheets/ARG-ONE-V5-NVME/ARG-ONE-V5-NVME-datasheet.pdf"
+    },
+    {
+     "connector": "ethernet",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Argon40Tech/argon-datasheets/main/datasheets/ARG-ONE-V5-NVME/ARG-ONE-V5-NVME-datasheet.pdf"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Argon40Tech/argon-datasheets/main/datasheets/ARG-ONE-V5-NVME/ARG-ONE-V5-NVME-datasheet.pdf"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Requires Pi bootloader June 2026 or newer (single-NVMe V5 datasheet)",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Argon40Tech/argon-datasheets/main/datasheets/ARG-ONE-V5-NVME/ARG-ONE-V5-NVME-datasheet.pdf"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Works with the Argon ONE V5 and V3 (NVMe) cases, the Argon NEO 5 and the Argon Industria PoE+ HAT (per the datasheet of the single-NVMe V5)",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Argon40Tech/argon-datasheets/main/datasheets/ARG-ONE-V5-NVME/ARG-ONE-V5-NVME-datasheet.pdf"
+    }
+   ],
+   "variant_id": "argon-one-v5-dual-m2",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": true,
+    "i2s": true,
+    "uart0": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "board_name": "Waveshare 4.2inch e-Paper Module",
+ "manufacturer": "Waveshare",
+ "variants": [
+  {
+   "variant_name": "4.2inch e-Paper Module (V2 panel, driver board Rev2.2)",
+   "form_factor": {
+    "value": "other",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/4.2inch-e-paper-module.htm"
+   },
+   "mount_position": {
+    "value": "cable-connected",
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Driver board 103.0 x 78.5 mm; screen 90.1 x 77.0 x 1.18 mm. No height above the Pi is given.",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/4.2inch_e-Paper_Module_Manual"
+   },
+   "power_requirements": {
+    "value": "3.3V / 5V; refresh power 26.4mW typ.; standby current <0.01uA. Old driver boards (before V2.1) support 3.3V only.",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/4.2inch_e-Paper_Module_Manual"
+   },
+   "device_tree_overlay": {
+    "value": "Enable SPI via raspi-config (dtparam=spi=on)",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/4.2inch_e-Paper_Module_Manual"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "VCC",
+     "function": "power-3v3",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/4.2inch_e-Paper_Module_Manual"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/4.2inch_e-Paper_Module_Manual"
+    },
+    {
+     "physical_pin": 19,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "DIN",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/waveshare/e-Paper/master/RaspberryPi_JetsonNano/python/lib/waveshare_epd/epdconfig.py"
+    },
+    {
+     "physical_pin": 23,
+     "bcm_gpio": 11,
+     "wiringpi_pin": -1,
+     "signal_label": "CLK",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/waveshare/e-Paper/master/RaspberryPi_JetsonNano/python/lib/waveshare_epd/epdconfig.py"
+    },
+    {
+     "physical_pin": 24,
+     "bcm_gpio": 8,
+     "wiringpi_pin": -1,
+     "signal_label": "CS",
+     "function": "spi",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/waveshare/e-Paper/master/RaspberryPi_JetsonNano/python/lib/waveshare_epd/epdconfig.py"
+    },
+    {
+     "physical_pin": 22,
+     "bcm_gpio": 25,
+     "wiringpi_pin": -1,
+     "signal_label": "DC",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/waveshare/e-Paper/master/RaspberryPi_JetsonNano/python/lib/waveshare_epd/epdconfig.py"
+    },
+    {
+     "physical_pin": 11,
+     "bcm_gpio": 17,
+     "wiringpi_pin": -1,
+     "signal_label": "RST",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/waveshare/e-Paper/master/RaspberryPi_JetsonNano/python/lib/waveshare_epd/epdconfig.py"
+    },
+    {
+     "physical_pin": 18,
+     "bcm_gpio": 24,
+     "wiringpi_pin": -1,
+     "signal_label": "BUSY",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/waveshare/e-Paper/master/RaspberryPi_JetsonNano/python/lib/waveshare_epd/epdconfig.py"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 18,
+     "wiringpi_pin": -1,
+     "signal_label": "PWR",
+     "function": "gpio-output",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/waveshare/e-Paper/master/RaspberryPi_JetsonNano/python/lib/waveshare_epd/epdconfig.py"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "spi0",
+     "chip_select": "CE0",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/waveshare/e-Paper/master/RaspberryPi_JetsonNano/python/lib/waveshare_epd/epdconfig.py"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/4.2inch-e-paper-module.htm"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/4.2inch-e-paper-module.htm"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://files.waveshare.com/upload/9/97/4.2inch_e-Paper_Schematic.pdf"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "SPI must not be occupied by other drivers; other drivers' overlays should be closed.",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/4.2inch_e-Paper_Module_Manual"
+    },
+    {
+     "statement": "If spi0-0 is occupied in config.txt, remove that occupation and change the driver to SPI device 0,1.",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/4.2inch_e-Paper_Module_Manual"
+    },
+    {
+     "statement": "After running the BCM2835-based C demo, the Pi must be rebooted before the Python demo works.",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/4.2inch_e-Paper_Module_Manual"
+    },
+    {
+     "statement": "Old driver board versions (before V2.1) only support a 3.3V environment.",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/4.2inch_e-Paper_Module_Manual"
+    },
+    {
+     "statement": "The extension cable should not exceed 20cm, otherwise data loss can occur.",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/4.2inch_e-Paper_Module_Manual"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "A level shifter on the board lets it work with 3.3V and 5V microcontrollers",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/4.2inch-e-paper-module.htm"
+    }
+   ],
+   "variant_id": "waveshare-epaper-4in2-module",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "board_name": "Pimoroni NVMe Base Duo",
+ "manufacturer": "Pimoroni",
+ "variants": [
+  {
+   "variant_name": "NVMe Base Duo",
+   "form_factor": {
+    "value": "bottom-board",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base-duo"
+   },
+   "mount_position": {
+    "value": "below-pi",
+    "evidence_type": "research",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base-duo"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Four long M2.5 hex standoffs attach the base to the Pi; long M2.5 screws can protrude through to mount a HAT's standoffs on top",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base-duo"
+   },
+   "power_requirements": {
+    "value": "27W power supply listed as needed for the Raspberry Pi 5 setup",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base-duo"
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [],
+   "buses_used": [
+    {
+     "bus": "other",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base-duo"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base-duo"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base-duo"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "SATA M.2 drives are not compatible; only NVMe M.2 SSDs",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base-duo"
+    },
+    {
+     "statement": "Bootloader firmware must be newer than May 2024 for NVMe to work well and to boot from SSD",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base-duo"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "A HAT can be mounted on top of the Pi 5 using the long M2.5 screws as mounting points for the HAT's standoffs",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base-duo"
+    },
+    {
+     "statement": "Booting from NVMe drives on the Duo is possible with up-to-date firmware",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base-duo"
+    },
+    {
+     "statement": "Can be installed in NVMe Base Case (different assembly steps)",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/article/getting-started-with-nvme-base-duo"
+    }
+   ],
+   "variant_id": "pimoroni-nvme-base-duo",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "board_name": "PoE HAT (G)",
+ "manufacturer": "Waveshare",
+ "variants": [
+  {
+   "variant_name": "PoE HAT (G)",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PoE_HAT_(G)"
+   },
+   "mount_position": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PoE_HAT_(G)"
+   },
+   "height_or_spacers": {
+    "value": "Board dimensions 56.5 × 64.98mm; standoffs pack, 2*20 header and 2*2 header included. Height is not stated.",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PoE_HAT_(G)"
+   },
+   "power_requirements": {
+    "value": "Output 5V 5A (MAX) on the GPIO header",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PoE_HAT_(G)"
+   },
+   "device_tree_overlay": {
+    "value": "No overlay stated. To avoid the Pi 5 current limit, add usb_max_current_enable=1 to /boot/firmware/config.txt.",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PoE_HAT_(G)"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PoE_HAT_(G)"
+    }
+   ],
+   "buses_used": [],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/poe-hat-g.htm"
+    },
+    {
+     "model": "Raspberry Pi CM 5",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/poe-hat-g.htm"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "ethernet",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PoE_HAT_(G)"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/poe-hat-g.htm"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Not compatible with Pi 4B or Pi 3B+; only the Pi 5 is supported",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PoE_HAT_(G)"
+    },
+    {
+     "statement": "The Pi 5 limits USB current when powered via the 40-pin header; workaround: usb_max_current_enable=1 in config.txt",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PoE_HAT_(G)"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Fits inside the official Pi 5 case",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/poe-hat-g.htm"
+    },
+    {
+     "statement": "Fits together with the official Pi 5 Active Cooler",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/poe-hat-g.htm"
+    }
+   ],
+   "no_gpio_signals": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PoE_HAT_(G)"
+   },
+   "variant_id": "poe-hat-pi5-generic",
+   "source_mentions": {
+    "pcie": false,
+    "fan": true,
+    "poe": true,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "board_name": "Keyestudio RPI 4-channel Relay Shield (KS0212)",
+ "manufacturer": "Keyestudio",
+ "variants": [
+  {
+   "variant_name": "KS0212",
+   "form_factor": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.keyestudio.com/KS0212_keyestudio_RPI_4-channel_Relay_Shield"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Fixed on top of the Pi with copper pillars and screws (height not stated)",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.keyestudio.com/KS0212_keyestudio_RPI_4-channel_Relay_Shield"
+   },
+   "power_requirements": {
+    "value": "Plugs directly into the Pi and uses its 5 V supply; control signal is TTL level",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.keyestudio.com/KS0212_keyestudio_RPI_4-channel_Relay_Shield"
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": 7,
+     "signal_label": "Relay 1 control",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.keyestudio.com/KS0212_keyestudio_RPI_4-channel_Relay_Shield"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 22,
+     "wiringpi_pin": 3,
+     "signal_label": "Relay 2 control",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.keyestudio.com/KS0212_keyestudio_RPI_4-channel_Relay_Shield"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 6,
+     "wiringpi_pin": 22,
+     "signal_label": "Relay 3 control",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.keyestudio.com/KS0212_keyestudio_RPI_4-channel_Relay_Shield"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 26,
+     "wiringpi_pin": 25,
+     "signal_label": "Relay 4 control",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.keyestudio.com/KS0212_keyestudio_RPI_4-channel_Relay_Shield"
+    }
+   ],
+   "buses_used": [],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 3",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.keyestudio.com/KS0212_keyestudio_RPI_4-channel_Relay_Shield"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.keyestudio.com/KS0212_keyestudio_RPI_4-channel_Relay_Shield"
+    }
+   ],
+   "stated_incompatibilities": [],
+   "stated_compatibilities": [],
+   "variant_id": "keyestudio-relay-4ch",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

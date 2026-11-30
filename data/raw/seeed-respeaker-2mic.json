@@ -1,0 +1,554 @@
+{
+ "board_name": "Seeed ReSpeaker 2-Mics Pi HAT",
+ "manufacturer": "Seeed Studio",
+ "variants": [
+  {
+   "variant_name": "V1.x (WM8960 codec)",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://files.seeedstudio.com/wiki/MIC_HATv1.0_for_raspberrypi/src/ReSpeaker%202-Mics%20Pi%20HAT_SCH.pdf"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "Micro USB port on the board must supply power for enough current when the speaker is used",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+   },
+   "device_tree_overlay": {
+    "value": "Seeed-Voice Driver (legacy install method); overlay name not stated",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 3,
+     "bcm_gpio": 2,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO2/SDA1",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://files.seeedstudio.com/wiki/MIC_HATv1.0_for_raspberrypi/src/ReSpeaker%202-Mics%20Pi%20HAT_SCH.pdf"
+    },
+    {
+     "physical_pin": 5,
+     "bcm_gpio": 3,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO3/SCL1",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://files.seeedstudio.com/wiki/MIC_HATv1.0_for_raspberrypi/src/ReSpeaker%202-Mics%20Pi%20HAT_SCH.pdf"
+    },
+    {
+     "physical_pin": 11,
+     "bcm_gpio": 17,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO17",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    },
+    {
+     "physical_pin": 19,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO10/MOSI",
+     "function": "spi",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    },
+    {
+     "physical_pin": 23,
+     "bcm_gpio": 11,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO11/SCLK",
+     "function": "spi",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 12,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO12",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 13,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO13",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    },
+    {
+     "bus": "i2s",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://files.seeedstudio.com/wiki/MIC_HATv1.0_for_raspberrypi/src/ReSpeaker%202-Mics%20Pi%20HAT_SCH.pdf"
+    },
+    {
+     "bus": "spi0",
+     "chip_select": "NONE",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x1a",
+     "device": "WM8960 codec",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://github.com/respeaker/seeed-voicecard/blob/master/seeed-2mic-voicecard-overlay.dts"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi Zero / Zero W",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    },
+    {
+     "model": "Raspberry Pi B+",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    },
+    {
+     "model": "Raspberry Pi 2 B",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    },
+    {
+     "model": "Raspberry Pi 3 B / 3 B+ / 3 A+",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    },
+    {
+     "model": "Raspberry Pi 4",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "usb",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "The legacy V1 driver install method does not work on the latest Raspberry Pi OS (desktop corruption, device not detected)",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/respeaker_2_mics_pi_hat_raspberry_v2/"
+    }
+   ],
+   "stated_compatibilities": [],
+   "variant_id": "seeed-respeaker-2mic",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": true,
+    "uart0": false
+   }
+  },
+  {
+   "variant_name": "V2.0 (TLV320AIC3104 codec)",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "research",
+    "source_url": ""
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.seeedstudio.com/respeaker_2_mics_pi_hat_raspberry_v2/"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://files.seeedstudio.com/wiki/ReSpeaker_2_Mics_Pi_HAT/202004059_ReSpeaker-2-Mics-Pi-HAT-V2.0_SCH_PDF_241121.pdf"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "Micro USB connector (J1) feeds VDD_5V; 3.3V regulator on board",
+    "evidence_type": "research",
+    "source_url": ""
+   },
+   "device_tree_overlay": {
+    "value": "dtoverlay=respeaker-2mic-v2_0 (Seeed seeed-linux-dtoverlays, compiled by user)",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.seeedstudio.com/respeaker_2_mics_pi_hat_raspberry_v2/"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 1,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "3V3",
+     "function": "power-3v3",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 4,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 3,
+     "bcm_gpio": 2,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO2/SDA1",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 5,
+     "bcm_gpio": 3,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO3/SCL1",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 7,
+     "bcm_gpio": 4,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO4/GCKL",
+     "function": "other",
+     "usage": "unknown",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 11,
+     "bcm_gpio": 17,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO17",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/respeaker_2_mics_pi_hat_raspberry_v2/"
+    },
+    {
+     "physical_pin": 12,
+     "bcm_gpio": 18,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO18",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 19,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO10/MOSI",
+     "function": "spi",
+     "usage": "optional",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 23,
+     "bcm_gpio": 11,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO11/SCLK",
+     "function": "spi",
+     "usage": "optional",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 32,
+     "bcm_gpio": 12,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO12",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 33,
+     "bcm_gpio": 13,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO13",
+     "function": "gpio",
+     "usage": "optional",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 35,
+     "bcm_gpio": 19,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO19",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 37,
+     "bcm_gpio": 26,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO26",
+     "function": "gpio-output",
+     "usage": "unknown",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 38,
+     "bcm_gpio": 20,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO20",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 40,
+     "bcm_gpio": 21,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO21",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Seeed-Studio/seeed-linux-dtoverlays/blob/master/overlays/rpi/respeaker-2mic-v2_0-overlay.dts"
+    },
+    {
+     "bus": "i2s",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Seeed-Studio/seeed-linux-dtoverlays/blob/master/overlays/rpi/respeaker-2mic-v2_0-overlay.dts"
+    },
+    {
+     "bus": "spi0",
+     "chip_select": "NONE",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/respeaker_2_mics_pi_hat_raspberry_v2/"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x18",
+     "device": "TLV320AIC3104 codec",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://github.com/Seeed-Studio/seeed-linux-dtoverlays/blob/master/overlays/rpi/respeaker-2mic-v2_0-overlay.dts"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/respeaker_2_mics_pi_hat_raspberry_v2/"
+    },
+    {
+     "model": "Raspberry Pi Zero W",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/respeaker_2_mics_pi_hat_raspberry_v2/"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "usb",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://files.seeedstudio.com/wiki/ReSpeaker_2_Mics_Pi_HAT/202004059_ReSpeaker-2-Mics-Pi-HAT-V2.0_SCH_PDF_241121.pdf"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://files.seeedstudio.com/wiki/ReSpeaker_2_Mics_Pi_HAT/202004059_ReSpeaker-2-Mics-Pi-HAT-V2.0_SCH_PDF_241121.pdf"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "research",
+     "source_url": ""
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Repository button demo (RPi.GPIO) does not work on Raspberry Pi 5; gpiozero alternative needed",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/respeaker_2_mics_pi_hat_raspberry_v2/"
+    },
+    {
+     "statement": "V2.0 codec address/driver must not be used for V1.x hardware",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.seeedstudio.com/respeaker_2_mics_pi_hat_faq/"
+    }
+   ],
+   "stated_compatibilities": [],
+   "variant_id": "seeed-respeaker-2mic~1",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": true,
+    "uart0": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "board_name": "Freenove Quad M.2 NVMe SSD HAT (Freenove Quad M.2 NVMe Adapter for Raspberry Pi)",
+ "manufacturer": "Freenove",
+ "variants": [
+  {
+   "variant_name": "Quad M.2 NVMe Adapter (4-Slot SSD Adapter Board)",
+   "form_factor": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "mount_position": {
+    "value": "cable-connected",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "When mounted above the Pi: two stacked M2.5x12+4 brass standoffs plus one single-pass standoff per hole",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+   },
+   "power_requirements": {
+    "value": "3.3V, up to 3A maximum; also has an external power interface and a Type-C power interface",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "other",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/README.md"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "The board cannot be powered by the external or Type-C power input alone; the PCIe cable must be connected",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Supports NVMe SSDs in sizes 2230, 2242, 2260 and 2280",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+    },
+    {
+     "statement": "Four NVMe SSDs can be connected at the same time",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+    }
+   ],
+   "no_gpio_signals": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+   },
+   "variant_id": "freenove-quad-m2-nvme",
+   "source_mentions": {
+    "pcie": true,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  },
+  {
+   "variant_name": "Dual M.2 NVMe Adapter (2-Slot SSD Adapter Board)",
+   "form_factor": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "mount_position": {
+    "value": "cable-connected",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "3.3V, up to 3A maximum; has an external power supply interface",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+    }
+   ],
+   "buses_used": [],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/README.md"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "The board cannot be powered by the external power input alone; the PCIe cable must be connected",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Two NVMe SSDs can run at the same time; sizes 2230, 2242, 2260 and 2280 are supported",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+    }
+   ],
+   "no_gpio_signals": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://raw.githubusercontent.com/Freenove/Freenove_Multi_M.2_NVMe_Adapter_for_Raspberry_Pi/main/Main_Tutorial.pdf"
+   },
+   "variant_id": "freenove-quad-m2-nvme~1",
+   "source_mentions": {
+    "pcie": true,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

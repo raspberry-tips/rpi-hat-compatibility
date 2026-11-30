@@ -1,0 +1,192 @@
+{
+ "board_name": "UPS HAT (B)",
+ "manufacturer": "Waveshare",
+ "variants": [
+  {
+   "variant_name": "UPS HAT (B)",
+   "form_factor": {
+    "value": "other",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/ups-hat-b.htm"
+   },
+   "mount_position": {
+    "value": "below-pi",
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/u/p/ups-hat-b-3.jpg"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/ups-hat-b.htm"
+   },
+   "height_or_spacers": {
+    "value": "Dimensions 56 x 85mm, mounting hole 3.0mm; height not stated",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/UPS_HAT_(B)"
+   },
+   "power_requirements": {
+    "value": "Charger 8.4V 2A input; 5V output up to 5A continuous (recommended not to exceed 4A long-term); 2x 18650 Li batteries (not included)",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/UPS_HAT_(B)"
+   },
+   "device_tree_overlay": {
+    "value": "No overlay named; I2C interface must be enabled via raspi-config",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/UPS_HAT_(B)"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/ups-hat-b.htm"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "SDA",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/UPS_HAT_(B)"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "SCL",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/UPS_HAT_(B)"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/UPS_HAT_(B)"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/UPS_HAT_(B)"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x42",
+     "device": "INA219 (board schematic: 'INA219 0x42')",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://files.waveshare.com/upload/8/8a/UPS_HAT_B_Schematic.pdf"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/ups-hat-b.htm"
+    },
+    {
+     "model": "Raspberry Pi 4B",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/ups-hat-b.htm"
+    },
+    {
+     "model": "Raspberry Pi 3B+",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/ups-hat-b.htm"
+    },
+    {
+     "model": "Raspberry Pi 3",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/UPS_HAT_(B)"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "pogo-pins",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/ups-hat-b.htm"
+    },
+    {
+     "connector": "usb",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/UPS_HAT_(B)"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/UPS_HAT_(B)"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Raspberry Pi 400 needs a GPIO adapter board or must be powered via the USB port instead of pogo pins; power not tested",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/UPS_HAT_(B)"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Does not use any GPIO resource for powering (pogo pins)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/ups-hat-b.htm"
+    }
+   ],
+   "variant_id": "waveshare-ups-hat-b",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

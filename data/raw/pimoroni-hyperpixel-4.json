@@ -1,0 +1,781 @@
+{
+ "board_name": "Pimoroni HyperPixel 4.0",
+ "manufacturer": "Pimoroni",
+ "variants": [
+  {
+   "variant_name": "HyperPixel 4.0 Rectangular (800x480)",
+   "form_factor": {
+    "value": "other",
+    "evidence_type": "stated",
+    "source_url": "https://github.com/pimoroni/hyperpixel4"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "research",
+    "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "4x metal standoffs and an extended female header that lifts the board to clear the USB/Ethernet ports. On Pi Zero it plugs straight on without the extended header.",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+   },
+   "power_requirements": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "device_tree_overlay": {
+    "value": "dtoverlay=vc4-kms-dpi-hyperpixel4 (built into Raspberry Pi OS); legacy: dtoverlay=hyperpixel4",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 0,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO0",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 1,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO1",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 2,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO2",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 3,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO3",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO4",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 5,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO5",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 6,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO6",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 7,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO7",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 8,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO8",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 9,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO9",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 12,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO12",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 13,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO13",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 14,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO14",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 15,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO15",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 16,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO16",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 17,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO17",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 20,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO20",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 21,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO21",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 22,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO22",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 23,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO23",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 24,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO24",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 25,
+     "wiringpi_pin": -1,
+     "signal_label": "DPI GPIO25",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 19,
+     "wiringpi_pin": -1,
+     "signal_label": "Backlight",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "Touch I2C SDA",
+     "function": "i2c",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 11,
+     "wiringpi_pin": -1,
+     "signal_label": "Touch I2C SCL",
+     "function": "i2c",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 27,
+     "wiringpi_pin": -1,
+     "signal_label": "Touch interrupt",
+     "function": "gpio-input",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "other",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4"
+    },
+    {
+     "bus": "i2c-other",
+     "chip_select": "",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Any Raspberry Pi with a 40-pin header",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+    },
+    {
+     "model": "Raspberry Pi Zero / Zero W",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+    },
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+    },
+    {
+     "model": "Raspberry Pi 4 / Pi 400",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4"
+    },
+    {
+     "model": "Raspberry Pi 3B+ and earlier",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Uses almost all GPIO pins, including the standard I2C pins; I2C and SPI must be disabled.",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+    },
+    {
+     "statement": "Uses all GPIO pins, including the standard I2C pins.",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+    },
+    {
+     "statement": "A legacy setup made for Pi 3B+ or earlier needs the installer re-run on a Pi 4.",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "I2C devices can be used at the same time via the alternate I2C breakout.",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+    }
+   ],
+   "variant_id": "pimoroni-hyperpixel-4",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  },
+  {
+   "variant_name": "HyperPixel 4.0 Square (720x720)",
+   "form_factor": {
+    "value": "other",
+    "evidence_type": "stated",
+    "source_url": "https://github.com/pimoroni/hyperpixel4"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "research",
+    "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "4x metal standoffs and an extended female header that clears the USB/Ethernet ports",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+   },
+   "power_requirements": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "device_tree_overlay": {
+    "value": "dtoverlay=vc4-kms-dpi-hyperpixel4sq (XP boards only)",
+    "evidence_type": "stated",
+    "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 0,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO0 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 1,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO1 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 2,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO2 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 3,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO3 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO4 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 5,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO5 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 6,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO6 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 7,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO7 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 8,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO8 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 9,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO9 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 12,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO12 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 13,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO13 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 14,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO14 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 15,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO15 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 16,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO16 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 17,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO17 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 20,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO20 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 21,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO21 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 22,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO22 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 23,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO23 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 24,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO24 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 25,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO25 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 19,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO19 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 27,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO27 (DPI/backlight/touch)",
+     "function": "other",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4/blob/pi3/src/hyperpixel4.dts"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "other",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Any Raspberry Pi with a 40-pin header",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+    },
+    {
+     "model": "Raspberry Pi 4 / Pi 400",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4"
+    },
+    {
+     "model": "Raspberry Pi 3B+ and earlier",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-hyperpixel-4"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Current kernel drivers only work with newer square boards marked XP; touch rotation commands do not work on the square variant.",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4"
+    },
+    {
+     "statement": "Uses almost all GPIO pins, including the standard I2C pins; I2C and SPI must be disabled.",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/hyperpixel4"
+    }
+   ],
+   "stated_compatibilities": [],
+   "variant_id": "pimoroni-hyperpixel-4~1",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

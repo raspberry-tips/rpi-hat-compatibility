@@ -1,0 +1,146 @@
+{
+ "board_name": "PCIe TO M.2 HAT+",
+ "manufacturer": "Waveshare",
+ "variants": [
+  {
+   "variant_name": "PCIe TO M.2 HAT+ (Basic Kit / Acce A / Acce B)",
+   "form_factor": {
+    "value": "HAT+",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_HAT%2B"
+   },
+   "mount_position": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_HAT%2B"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/pcie-to-m.2-hat-plus.htm"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Standoff pack and 2*20 pin header included; height not stated",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/pcie-to-m.2-hat-plus.htm"
+   },
+   "power_requirements": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "device_tree_overlay": {
+    "value": "dtparam=pciex1 (enable PCIe); optional dtparam=pciex1_gen=3 for Gen3",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_HAT%2B"
+   },
+   "header_pins": [],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_HAT%2B"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x40",
+     "device": "INA219 power monitor (default; address changeable via resistors on the back)",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_HAT%2B"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_HAT%2B"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_HAT%2B"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/pcie-to-m.2-hat-plus.htm"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Only supports Raspberry Pi 5 (other Pi models not supported)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_HAT%2B"
+    },
+    {
+     "statement": "NVMe boot requires changing boot configuration (BOOT_ORDER)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_HAT%2B"
+    },
+    {
+     "statement": "PCIe interface must be enabled in config.txt",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_HAT%2B"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "M.2 NVMe SSDs in 2230/2242 size, Gen2 and Gen3 modes, booting Pi 5 from SSD",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_HAT%2B"
+    },
+    {
+     "statement": "Airflow vent for Pi 5 cooling fan",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_HAT%2B"
+    }
+   ],
+   "variant_id": "waveshare-pcie-to-m2",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

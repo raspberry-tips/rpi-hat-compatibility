@@ -1,0 +1,204 @@
+{
+ "board_name": "SunFounder Pironman 5",
+ "manufacturer": "SunFounder",
+ "variants": [
+  {
+   "variant_name": "Pironman 5",
+   "form_factor": {
+    "value": "case-with-boards",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/intro_pironman5.html"
+   },
+   "mount_position": {
+    "value": "inside-case",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/intro_pironman5.html"
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": true,
+    "evidence_type": "stated",
+    "source_url": "https://forum.sunfounder.com/t/just-a-questio-about-the-available-kits/3252"
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/hardware/nvme_pip.html"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Case dimension 111.9x78.5x117mm",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/intro_pironman5.html"
+   },
+   "power_requirements": {
+    "value": "27W supply recommended to avoid reboots",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/intro_pironman5.html"
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 13,
+     "wiringpi_pin": -1,
+     "signal_label": "IR Receiver",
+     "function": "gpio-input",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/hardware/io_board.html"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 6,
+     "wiringpi_pin": -1,
+     "signal_label": "FAN",
+     "function": "gpio-output",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/hardware/io_board.html"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "RGB",
+     "function": "spi",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/hardware/io_board.html"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/hardware/io_board.html"
+    },
+    {
+     "bus": "spi0",
+     "chip_select": "",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/hardware/io_board.html"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x3C",
+     "device": "OLED screen (0.96'' 128x64)",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/hardware/io_board.html"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/intro_pironman5.html"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "hdmi",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/intro_pironman5.html"
+    },
+    {
+     "connector": "usb",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/intro_pironman5.html"
+    },
+    {
+     "connector": "ethernet",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/intro_pironman5.html"
+    },
+    {
+     "connector": "rtc-battery",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/intro_pironman5.html"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/intro_pironman5.html"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/hardware/io_board.html"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/hardware/nvme_pip.html"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Pi PCIe interface limited to 5V/1A; high-current NVMe may need extra 5V via J3; J4 FORCE ENABLE solder bridge if PCIe switch signal unsupported",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/hardware/nvme_pip.html"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Fully compatible with Hailo-8L AI accelerator",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/intro_pironman5.html"
+    },
+    {
+     "statement": "Supports NVMe M.2 SSDs 2230/2242/2260/2280 (PCIe Gen 2.0 / Gen 3.0)",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5/hardware/nvme_pip.html"
+    }
+   ],
+   "dsi_access": {
+    "value": "yes",
+    "evidence_type": "measurement",
+    "source_url": ""
+   },
+   "variant_id": "sunfounder-pironman5",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": false,
+    "i2s": false,
+    "uart0": true
+   }
+  }
+ ]
+}

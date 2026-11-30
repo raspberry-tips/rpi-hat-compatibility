@@ -1,0 +1,188 @@
+{
+ "board_name": "Geekworm X1001 V1.1 NVMe M.2 SSD Shield (PIP) for Raspberry Pi 5",
+ "manufacturer": "Geekworm / SupTronics",
+ "variants": [
+  {
+   "variant_name": "X1001 V1.1",
+   "form_factor": {
+    "value": "other",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1001"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://suptronics.com/Raspberrypi/Storage/x1001-v1.1.html"
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": true,
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1001"
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1001"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "M2.5x17mm F/F spacers",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1001"
+   },
+   "power_requirements": {
+    "value": "Optional XH2.54 5V auxiliary input for high-current SSDs",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1001"
+   },
+   "device_tree_overlay": {
+    "value": "dtparam=pciex1 (alias dtparam=nvme); optional dtparam=pciex1_gen=3",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1001"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "other",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://suptronics.com/Raspberrypi/Storage/x1001-v1.1.html"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://suptronics.com/Raspberrypi/Storage/x1001-v1.1.html"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://suptronics.com/Raspberrypi/Storage/x1001-v1.1.html"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "NVMe only: M.2 SATA, PCIe AHCI and other non-NVMe M.2 devices don't work",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    },
+    {
+     "statement": "Avoid NVMe SSDs with a Phison or Maxio MAP1202 controller (e.g. WD Blue SN580, WD Black SN850/SN770, Kingston NV3, etc.)",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    },
+    {
+     "statement": "Raspberry Pi OS Bullseye is not supported for PCIe",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    },
+    {
+     "statement": "Forcing PCIe Gen 3.0 may be unstable with some SSDs",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    },
+    {
+     "statement": "Possible conflict between the camera cable and the PIP board installation should be checked",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Compatible with other HAT boards (stackable with an extended female header)",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    },
+    {
+     "statement": "Can be used with the official Active Cooler installed",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    },
+    {
+     "statement": "Supports the Hailo-8 AI accelerator (AI Kit)",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    },
+    {
+     "statement": "Can be combined with the Geekworm UPS boards X1200, X1201, X1202, X1203, X1205, X1206 and X-UPS1",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    },
+    {
+     "statement": "Matching case P579 / P579-V2",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1001"
+    }
+   ],
+   "variant_id": "geekworm-x1001",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": true,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

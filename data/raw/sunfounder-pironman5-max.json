@@ -1,0 +1,224 @@
+{
+ "board_name": "SunFounder Pironman 5 MAX",
+ "manufacturer": "SunFounder",
+ "variants": [
+  {
+   "variant_name": "Pironman 5 MAX",
+   "form_factor": {
+    "value": "case-with-boards",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/intro_pironman5_max.html"
+   },
+   "mount_position": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/hardware/io_board.html"
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/hardware/nvme_pip.html"
+   },
+   "uses_fan_connector": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/faq.html"
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Case dimension 111.9 x 78.5 x 117 mm (with tower cooler)",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/intro_pironman5_max.html"
+   },
+   "power_requirements": {
+    "value": "Official 27W supply or SunFounder 27W PD supply recommended; USB-C 5V/5A input. NVMe PIP 3.3V rail up to 3A, extra 5V can be fed via J3 because PCIe port only gives 5V/1A",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/intro_pironman5_max.html"
+   },
+   "device_tree_overlay": {
+    "value": "No dedicated overlay named; I2C must be enabled with dtparam=i2c_arm=on and SPI enabled via raspi-config",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/faq.html"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 13,
+     "wiringpi_pin": -1,
+     "signal_label": "IR Receiver",
+     "function": "gpio-input",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/hardware/io_board.html"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "OLED SDA",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/hardware/io_board.html"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "OLED SCL",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/hardware/io_board.html"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 6,
+     "wiringpi_pin": -1,
+     "signal_label": "FAN",
+     "function": "gpio-output",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/hardware/io_board.html"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 5,
+     "wiringpi_pin": -1,
+     "signal_label": "FLED",
+     "function": "gpio-output",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/hardware/io_board.html"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "RGB",
+     "function": "spi",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/hardware/io_board.html"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/hardware/io_board.html"
+    },
+    {
+     "bus": "spi0",
+     "chip_select": "",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/hardware/io_board.html"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x3C",
+     "device": "OLED display (0.96\")",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/hardware/io_board.html"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/intro_pironman5_max.html"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "hdmi",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/intro_pironman5_max.html"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/faq.html"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/hardware/nvme_pip.html"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "The Raspberry Pi AI HAT+ doesn't fit the Pironman 5 MAX",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/faq.html"
+    },
+    {
+     "statement": "PCIe Gen3 is not supported by the Dual NVMe PIP",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/hardware/nvme_pip.html"
+    },
+    {
+     "statement": "From v1.3.6 the vibration switch jumper must be removed to avoid occupying GPIO pins and conflicts",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/faq.html"
+    },
+    {
+     "statement": "Some NVMe SSDs (e.g. WD Blue SN5000) cause restarts on read/write; workaround: bootloader update, pcie_aspm=off",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/faq.html"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Two M.2 slots for NVMe SSDs or Hailo-8/8L AI accelerators",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/intro_pironman5_max.html"
+    },
+    {
+     "statement": "Hailo module from Raspberry Pi AI Kit can be inserted into the NVMe PIP",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_max/faq.html"
+    }
+   ],
+   "variant_id": "sunfounder-pironman5-max",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": false,
+    "i2s": false,
+    "uart0": true
+   }
+  }
+ ]
+}

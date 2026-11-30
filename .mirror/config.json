@@ -1,0 +1,302 @@
+{
+  "github": "https://github.com/raspberry-tips/rpi-hat-compatibility",
+  "hf_repo": "raspberry-tips/raspberry-pi-hat-compatibility",
+  "kaggle_id": "philippschweizer/raspberry-pi-hat-compatibility",
+  "title": "Raspberry Pi HAT Compatibility",
+  "subtitle": "Pins, buses and conflicts of 75 HATs, cases and add-on boards, with sources",
+  "files": [
+    "data/variants.csv",
+    "data/pairs.csv",
+    "data/findings.csv",
+    "data/evidence.csv"
+  ],
+  "size_category": "1K<n<10K",
+  "keywords": [
+    "raspberry-pi",
+    "hardware",
+    "gpio",
+    "hat",
+    "compatibility",
+    "open-data"
+  ],
+  "kaggle_keywords": [
+    "computer science",
+    "electronics",
+    "internet of things"
+  ],
+  "update_frequency": "quarterly",
+  "sources": "Manufacturer product pages, documentation, datasheets, schematics and GitHub repositories (Raspberry Pi, Pimoroni, Adafruit, Waveshare, HiFiBerry, Geekworm, Argon40, SunFounder and others), official device-tree overlays. Every fact links its own source in evidence.csv. Method: https://github.com/raspberry-tips/rpi-hat-compatibility",
+  "hf_configs": [
+    {
+      "config_name": "variants",
+      "data_files": "variants.csv",
+      "default": true
+    },
+    {
+      "config_name": "pairs",
+      "data_files": "pairs.csv"
+    },
+    {
+      "config_name": "findings",
+      "data_files": "findings.csv"
+    },
+    {
+      "config_name": "evidence",
+      "data_files": "evidence.csv"
+    }
+  ],
+  "resources": [
+    {
+      "path": "variants.csv",
+      "description": "One row per board variant (88 variants of 75 boards).",
+      "schema": {
+        "fields": [
+          {
+            "name": "variant_id",
+            "type": "string",
+            "description": "Stable id; also the id in the tool's ?boards= link."
+          },
+          {
+            "name": "board_id",
+            "type": "string",
+            "description": "Board id; several variants can share one."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Board name as shown in the tool."
+          },
+          {
+            "name": "manufacturer",
+            "type": "string",
+            "description": "Manufacturer."
+          },
+          {
+            "name": "variant",
+            "type": "string",
+            "description": "Variant name as stated in the sources."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Storage & AI (PCIe), Audio, Displays, Radio & interfaces, Power & PoE, Cases or Other."
+          },
+          {
+            "name": "form_factor",
+            "type": "string",
+            "description": "HAT, HAT+, pHAT, bottom-board, case-with-boards, other or unknown."
+          },
+          {
+            "name": "mount_position",
+            "type": "string",
+            "description": "on-top, below-pi, inside-case, cable-connected or unknown."
+          },
+          {
+            "name": "mount_derived",
+            "type": "boolean",
+            "description": "true if the mount position was derived from the form factor (HAT spec) rather than stated."
+          },
+          {
+            "name": "gpio_passthrough",
+            "type": "string",
+            "description": "Whether the 40-pin header is passed through: yes, no, extender or unknown."
+          },
+          {
+            "name": "hat_eeprom",
+            "type": "string",
+            "description": "HAT ID EEPROM present: yes, no or unknown."
+          },
+          {
+            "name": "hat_plus_class",
+            "type": "string",
+            "description": "HAT+ class where stated (stackable, legacy-hat) or unknown."
+          },
+          {
+            "name": "uses_pcie_ffc",
+            "type": "string",
+            "description": "Uses the Pi 5 PCIe connector: yes, no, unknown, or not-mentioned (sources never touch the topic)."
+          },
+          {
+            "name": "uses_fan_connector",
+            "type": "string",
+            "description": "Uses the Pi 5 fan header: yes, no, unknown or not-mentioned."
+          },
+          {
+            "name": "uses_poe_header",
+            "type": "string",
+            "description": "Uses the PoE header: yes, no, unknown or not-mentioned."
+          },
+          {
+            "name": "powers_the_pi",
+            "type": "string",
+            "description": "Supplies power to the Pi: yes, no or unknown."
+          },
+          {
+            "name": "pi_support",
+            "type": "string",
+            "description": "Pi models named by the manufacturer: any (40-pin generic or none named), 5only, 5 (Pi 5 and older) or old (only models before the Pi 5)."
+          },
+          {
+            "name": "gpio_used",
+            "type": "string",
+            "description": "BCM GPIO numbers with function and usage (always/optional), separated by semicolons."
+          },
+          {
+            "name": "buses",
+            "type": "string",
+            "description": "Buses used (i2c1, spi0, i2s, uart0 ...), separated by semicolons."
+          },
+          {
+            "name": "i2c_addresses",
+            "type": "string",
+            "description": "I2C addresses, separated by semicolons."
+          },
+          {
+            "name": "unknown_fields",
+            "type": "string",
+            "description": "Relevant facts the manufacturer does not state."
+          },
+          {
+            "name": "tool_url",
+            "type": "string",
+            "description": "Link to this variant in the HAT-Check tool."
+          },
+          {
+            "name": "sources",
+            "type": "string",
+            "description": "Source URLs, separated by ' | '."
+          }
+        ]
+      }
+    },
+    {
+      "path": "pairs.csv",
+      "description": "One row per pair of variants of different boards (3,814 pairs) with the verdict shown in the tool.",
+      "schema": {
+        "fields": [
+          {
+            "name": "variant_a",
+            "type": "string",
+            "description": "variant_id of the first board."
+          },
+          {
+            "name": "variant_b",
+            "type": "string",
+            "description": "variant_id of the second board."
+          },
+          {
+            "name": "verdict",
+            "type": "string",
+            "description": "Verdict as shown in the tool: conflict, warning, unclear or no_known_conflict (rules found nothing; not a guarantee). Footnote findings don't count."
+          },
+          {
+            "name": "conflicts",
+            "type": "numeric",
+            "description": "Number of conflict findings."
+          },
+          {
+            "name": "warnings",
+            "type": "numeric",
+            "description": "Number of warnings (works with changes)."
+          },
+          {
+            "name": "unclear",
+            "type": "numeric",
+            "description": "Number of unclear points that affect the verdict (a relevant fact is not stated)."
+          },
+          {
+            "name": "footnotes",
+            "type": "numeric",
+            "description": "Unclear points the tool shows only as a footnote (unknown HAT+ class or mount position)."
+          },
+          {
+            "name": "tool_url",
+            "type": "string",
+            "description": "Opens this pair in the HAT-Check tool."
+          }
+        ]
+      }
+    },
+    {
+      "path": "findings.csv",
+      "description": "One row per finding of the rules engine (6,541).",
+      "schema": {
+        "fields": [
+          {
+            "name": "variant_a",
+            "type": "string",
+            "description": "variant_id of the first board."
+          },
+          {
+            "name": "variant_b",
+            "type": "string",
+            "description": "variant_id of the second board."
+          },
+          {
+            "name": "severity",
+            "type": "string",
+            "description": "conflict, warning or unclear."
+          },
+          {
+            "name": "affects_verdict",
+            "type": "boolean",
+            "description": "false for footnote findings (unknown HAT+ class or mount position) that the tool doesn't count in the verdict."
+          },
+          {
+            "name": "rule",
+            "type": "string",
+            "description": "Rule group, e.g. pcie, gpio, stack, i2c, hat-class."
+          },
+          {
+            "name": "message_key",
+            "type": "string",
+            "description": "Message template id in scripts/conflicts.py."
+          },
+          {
+            "name": "message",
+            "type": "string",
+            "description": "English explanation."
+          }
+        ]
+      }
+    },
+    {
+      "path": "evidence.csv",
+      "description": "One row per stated fact (2,391) with evidence type and source.",
+      "schema": {
+        "fields": [
+          {
+            "name": "variant_id",
+            "type": "string",
+            "description": "Variant the fact belongs to."
+          },
+          {
+            "name": "field",
+            "type": "string",
+            "description": "Data field, e.g. gpio_passthrough, header_pins, i2c_devices."
+          },
+          {
+            "name": "detail",
+            "type": "string",
+            "description": "Extra context such as the pin label or device name."
+          },
+          {
+            "name": "value",
+            "type": "string",
+            "description": "Stated value."
+          },
+          {
+            "name": "evidence_type",
+            "type": "string",
+            "description": "stated (in the manufacturer document, matched word for word in a stored copy), research, photo, measurement, derived or not_stated."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Manufacturer document the fact comes from; empty for photos, measurements and some research rows."
+          }
+        ]
+      }
+    }
+  ]
+}

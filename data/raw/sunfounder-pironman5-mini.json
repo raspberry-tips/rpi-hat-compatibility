@@ -1,0 +1,190 @@
+{
+ "board_name": "SunFounder Pironman 5 Mini",
+ "manufacturer": "SunFounder",
+ "variants": [
+  {
+   "variant_name": "Pironman 5 Mini",
+   "form_factor": {
+    "value": "case-with-boards",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/intro_pironman5_mini.html"
+   },
+   "mount_position": {
+    "value": "inside-case",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/faq.html"
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+   },
+   "uses_fan_connector": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/faq.html"
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Case dimension 67.8x98.6x101.5mm",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/intro_pironman5_mini.html"
+   },
+   "power_requirements": {
+    "value": "Official 27W or SunFounder 27W PD supply recommended; USB Type C 5V/5A power input",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/intro_pironman5_mini.html"
+   },
+   "device_tree_overlay": {
+    "value": "Optional dtparam for RTC trickle charging (ML1220 only)",
+    "evidence_type": "stated",
+    "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "RGB (WS2812 data, SPI MOSI)",
+     "function": "spi",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 6,
+     "wiringpi_pin": -1,
+     "signal_label": "FAN (RGB side fan on/off)",
+     "function": "gpio-output",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 5,
+     "wiringpi_pin": -1,
+     "signal_label": "FAN RGB (side fan LED on/off)",
+     "function": "gpio-output",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "spi0",
+     "chip_select": "",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+    },
+    {
+     "bus": "other",
+     "chip_select": "PCIe (NVMe M.2 M-key via FFC)",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/intro_pironman5_mini.html"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "rtc-battery",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+    },
+    {
+     "connector": "pogo-pins",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "The Raspberry Pi AI HAT+ doesn't fit the Pironman 5",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/faq.html"
+    },
+    {
+     "statement": "Micro HDMI cables from other makers with a plug shorter than 65 mm can lose contact",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/faq.html"
+    },
+    {
+     "statement": "Do not enable trickle charging with a CR1220 battery",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Hailo AI module from the Raspberry Pi AI Kit can be inserted directly into the Pironman 5 Mini HAT",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/faq.html"
+    },
+    {
+     "statement": "NVMe SSD sizes 2230, 2242, 2260, 2280",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/intro_pironman5_mini.html"
+    },
+    {
+     "statement": "The battery holder takes a CR1220 or ML1220 cell",
+     "evidence_type": "stated",
+     "source_url": "https://docs.sunfounder.com/projects/pironman5/en/latest/pironman5_mini/hardware/io_board.html"
+    }
+   ],
+   "variant_id": "sunfounder-pironman5-mini",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": false,
+    "i2s": false,
+    "uart0": true
+   }
+  }
+ ]
+}

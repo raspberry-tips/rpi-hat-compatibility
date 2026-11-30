@@ -1,0 +1,342 @@
+{
+ "board_name": "Pimoroni Pirate Audio",
+ "manufacturer": "Pimoroni",
+ "variants": [
+  {
+   "variant_name": "Pirate Audio audio-output boards (e.g. Line Out, Headphone Amp)",
+   "form_factor": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://shop.pimoroni.com/products/pirate-audio-line-out"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "device_tree_overlay": {
+    "value": "dtoverlay=hifiberry-dac and gpio=25=op,dh in /boot/config.txt; optionally dtparam=audio=off",
+    "evidence_type": "stated",
+    "source_url": "https://github.com/pimoroni/pirate-audio"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 5,
+     "wiringpi_pin": -1,
+     "signal_label": "Button A",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 6,
+     "wiringpi_pin": -1,
+     "signal_label": "Button B",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 16,
+     "wiringpi_pin": -1,
+     "signal_label": "Button X",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 24,
+     "wiringpi_pin": -1,
+     "signal_label": "Button Y",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 25,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO25",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 9,
+     "wiringpi_pin": -1,
+     "signal_label": "Display DC",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 13,
+     "wiringpi_pin": -1,
+     "signal_label": "Backlight",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "spi0",
+     "chip_select": "CE1",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio"
+    },
+    {
+     "bus": "i2s",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [],
+   "other_connectors_used": [],
+   "stated_incompatibilities": [
+    {
+     "statement": "PiDi Spotify (software) does not work alongside Mopidy",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio"
+    }
+   ],
+   "stated_compatibilities": [],
+   "variant_id": "pimoroni-pirate-audio",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": true,
+    "uart0": false
+   }
+  },
+  {
+   "variant_name": "Pirate Audio: Dual Mic",
+   "form_factor": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://shop.pimoroni.com/products/pirate-audio-line-out"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "device_tree_overlay": {
+    "value": "dtoverlay=adau7002-simple",
+    "evidence_type": "stated",
+    "source_url": "https://github.com/pimoroni/pirate-audio/tree/master/clip-recorder"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 5,
+     "wiringpi_pin": -1,
+     "signal_label": "Button A",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 6,
+     "wiringpi_pin": -1,
+     "signal_label": "Button B",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 16,
+     "wiringpi_pin": -1,
+     "signal_label": "Button X",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 24,
+     "wiringpi_pin": -1,
+     "signal_label": "Button Y",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 25,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO25",
+     "function": "gpio",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 9,
+     "wiringpi_pin": -1,
+     "signal_label": "Display DC",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 13,
+     "wiringpi_pin": -1,
+     "signal_label": "Backlight",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "research",
+     "source_url": ""
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "spi0",
+     "chip_select": "CE1",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio/tree/master/clip-recorder"
+    },
+    {
+     "bus": "i2s",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/pimoroni/pirate-audio"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [],
+   "other_connectors_used": [],
+   "stated_incompatibilities": [],
+   "stated_compatibilities": [],
+   "variant_id": "pimoroni-pirate-audio~1",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": true,
+    "uart0": false
+   }
+  }
+ ]
+}

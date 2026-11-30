@@ -1,0 +1,277 @@
+{
+ "board_name": "Geekworm X1002",
+ "manufacturer": "Geekworm",
+ "variants": [
+  {
+   "variant_name": "X1002 V1.0",
+   "form_factor": {
+    "value": "bottom-board",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1002"
+   },
+   "mount_position": {
+    "value": "below-pi",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1002"
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1002"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "4 x M2.5x5mm F/F spacers supplied; M2.5x6mm F/F spacers required inside P580 case",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1002"
+   },
+   "power_requirements": {
+    "value": "5 VDC ±5% via FFC & GPIO pin header; FFC max 5W; SSD supply 3.3V max 3.5A",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1002"
+   },
+   "device_tree_overlay": {
+    "value": "PCIe must be enabled in config.txt; optional dtparam=pciex1_gen=3 to force Gen3",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1002"
+   },
+   "header_pins": [],
+   "buses_used": [],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "NVMe only: M.2 SATA, PCIe AHCI and other non-NVMe M.2 devices don't work",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    },
+    {
+     "statement": "Raspberry Pi OS bullseye not supported (PCIe needs Bookworm)",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    },
+    {
+     "statement": "In P580 metal case the FPC cable may short against the case; insulate with tape",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Other HATs can be used alongside it",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    },
+    {
+     "statement": "Supports official active cooler",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    },
+    {
+     "statement": "Can be used with the H505 active cooler installed",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    },
+    {
+     "statement": "Matching case P580",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    },
+    {
+     "statement": "Matching UPS: X1207 / X1209 / X-UPS1",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    }
+   ],
+   "variant_id": "geekworm-x1002",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": true,
+    "i2s": false,
+    "uart0": false
+   }
+  },
+  {
+   "variant_name": "X1002 V1.1",
+   "form_factor": {
+    "value": "bottom-board",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1002"
+   },
+   "mount_position": {
+    "value": "below-pi",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1002"
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1002"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "4 x M2.5x5mm F/F spacers supplied; M2.5x6mm F/F spacers required inside P580 case",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1002_Hardware"
+   },
+   "power_requirements": {
+    "value": "5 VDC ±5% via FFC & GPIO pin header (pogo pin power supply added in V1.1); FFC max 5W; SSD supply 3.3V max 3.5A",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1002"
+   },
+   "device_tree_overlay": {
+    "value": "PCIe must be enabled in config.txt; optional dtparam=pciex1_gen=3 to force Gen3",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1002"
+   },
+   "header_pins": [],
+   "buses_used": [],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "pogo-pins",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "NVMe only: M.2 SATA, PCIe AHCI and other non-NVMe M.2 devices don't work",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    },
+    {
+     "statement": "Raspberry Pi OS bullseye not supported (PCIe needs Bookworm)",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    },
+    {
+     "statement": "In P580 metal case the FPC cable may short against the case; insulate with tape",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Other HATs can be used alongside it",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    },
+    {
+     "statement": "Supports official active cooler",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    },
+    {
+     "statement": "Can be used with the H505 active cooler installed",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    },
+    {
+     "statement": "Matching case P580",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    },
+    {
+     "statement": "Matching UPS: X1207 / X1209 / X-UPS1",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1002"
+    }
+   ],
+   "variant_id": "geekworm-x1002~1",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": true,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

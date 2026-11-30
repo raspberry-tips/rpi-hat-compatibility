@@ -1,0 +1,353 @@
+{
+ "board_name": "Adafruit RGB Matrix Bonnet for Raspberry Pi",
+ "manufacturer": "Adafruit",
+ "variants": [
+  {
+   "variant_name": "RGB Matrix Bonnet (Product ID 3211)",
+   "form_factor": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-rgb-matrix-bonnet-for-raspberry-pi.pdf"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://github.com/adafruit/Adafruit-RGB-Matrix-Bonnet-PCB/blob/master/Adafruit%20RGB%20Matrix%20Bonnet.brd"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+   },
+   "height_or_spacers": {
+    "value": "13.1mm total height. A riser header is suggested on Pis with PoE pins.",
+    "evidence_type": "stated",
+    "source_url": "https://www.adafruit.com/product/3211"
+   },
+   "power_requirements": {
+    "value": "External 5V supply into the DC jack for the matrix: 2A minimum, 4A or 10A for larger panels. Protection circuit limits the voltage to 5.8V.",
+    "evidence_type": "stated",
+    "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 5,
+     "wiringpi_pin": -1,
+     "signal_label": "R1",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 13,
+     "wiringpi_pin": -1,
+     "signal_label": "G1",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 6,
+     "wiringpi_pin": -1,
+     "signal_label": "B1",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 12,
+     "wiringpi_pin": -1,
+     "signal_label": "R2",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 16,
+     "wiringpi_pin": -1,
+     "signal_label": "G2",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 23,
+     "wiringpi_pin": -1,
+     "signal_label": "B2",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": -1,
+     "signal_label": "OE",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 17,
+     "wiringpi_pin": -1,
+     "signal_label": "CLK",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 21,
+     "wiringpi_pin": -1,
+     "signal_label": "LAT",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 22,
+     "wiringpi_pin": -1,
+     "signal_label": "A",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 26,
+     "wiringpi_pin": -1,
+     "signal_label": "B",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 27,
+     "wiringpi_pin": -1,
+     "signal_label": "C",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 20,
+     "wiringpi_pin": -1,
+     "signal_label": "D",
+     "function": "gpio-output",
+     "usage": "optional",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 24,
+     "wiringpi_pin": -1,
+     "signal_label": "E",
+     "function": "gpio-output",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 18,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO18",
+     "function": "pwm",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "other",
+     "chip_select": "",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-rgb-matrix-bonnet-for-raspberry-pi.pdf"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi Zero",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3211"
+    },
+    {
+     "model": "Raspberry Pi Zero W/WH",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3211"
+    },
+    {
+     "model": "Raspberry Pi Model A+",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3211"
+    },
+    {
+     "model": "Raspberry Pi Model B+",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3211"
+    },
+    {
+     "model": "Raspberry Pi 2",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3211"
+    },
+    {
+     "model": "Raspberry Pi 3",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3211"
+    },
+    {
+     "model": "Raspberry Pi 4",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3211"
+    },
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3211"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3211"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-rgb-matrix-bonnet-for-raspberry-pi.pdf"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "1-Wire on its default pin 4 interferes with the matrix; move it to another pin, e.g. dtoverlay=w1-gpio gpiopin=19",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "statement": "On Pis with PoE headers the bonnet may touch the PoE pins; a riser header is recommended",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3211"
+    },
+    {
+     "statement": "The 'quality' option disables HDMI and 3.5mm audio (snd_bcm2835)",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-rgb-matrix-bonnet-for-raspberry-pi.pdf"
+    },
+    {
+     "statement": "Does not work with older 26-pin Pi boards",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3211"
+    },
+    {
+     "statement": "Not for NeoPixel, DotStar or other addressable LEDs",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/3211"
+    },
+    {
+     "statement": "Overclocked Pis may cause visual glitches",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-rgb-matrix-bonnet-for-raspberry-pi.pdf"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "I2C, UART, SPI pins (incl. CE0, CE1) and GPIO25 and GPIO19 are left unused",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-rgb-matrix-bonnet-for-raspberry-pi/pinouts"
+    },
+    {
+     "statement": "USB audio adapters still work with the 'quality' option",
+     "evidence_type": "stated",
+     "source_url": "https://cdn-learn.adafruit.com/downloads/pdf/adafruit-rgb-matrix-bonnet-for-raspberry-pi.pdf"
+    }
+   ],
+   "variant_id": "adafruit-rgb-matrix-bonnet",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": true,
+    "i2s": true,
+    "uart0": false
+   }
+  }
+ ]
+}

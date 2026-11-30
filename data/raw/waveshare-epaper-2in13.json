@@ -1,0 +1,248 @@
+{
+ "board_name": "Waveshare 2.13inch e-Paper HAT (V4)",
+ "manufacturer": "Waveshare",
+ "variants": [
+  {
+   "variant_name": "2.13inch e-Paper HAT V4",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "research",
+    "source_url": ""
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://files.waveshare.com/upload/4/44/2.13inch_e-Paper_HAT_Schematic_diagram.pdf"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Driver board 65 x 30.2 mm; the height above the Pi is not stated",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+   },
+   "power_requirements": {
+    "value": "3.3V / 5V operating voltage; the panel itself works at 3.3V",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+   },
+   "device_tree_overlay": {
+    "value": "Enable SPI via raspi-config (dtparam=spi=on); no specific overlay",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 19,
+     "bcm_gpio": 10,
+     "wiringpi_pin": -1,
+     "signal_label": "DIN",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 23,
+     "bcm_gpio": 11,
+     "wiringpi_pin": -1,
+     "signal_label": "CLK",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 24,
+     "bcm_gpio": 8,
+     "wiringpi_pin": -1,
+     "signal_label": "CS",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 22,
+     "bcm_gpio": 25,
+     "wiringpi_pin": -1,
+     "signal_label": "DC",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 11,
+     "bcm_gpio": 17,
+     "wiringpi_pin": -1,
+     "signal_label": "RST",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 18,
+     "bcm_gpio": 24,
+     "wiringpi_pin": -1,
+     "signal_label": "BUSY",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 18,
+     "wiringpi_pin": -1,
+     "signal_label": "PWR",
+     "function": "gpio-output",
+     "usage": "unknown",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/waveshare/e-Paper/master/RaspberryPi_JetsonNano/python/lib/waveshare_epd/epdconfig.py"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "VCC",
+     "function": "power-3v3",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+    },
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "RPI_5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://files.waveshare.com/upload/4/44/2.13inch_e-Paper_HAT_Schematic_diagram.pdf"
+    },
+    {
+     "physical_pin": 4,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "RPI_5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://files.waveshare.com/upload/4/44/2.13inch_e-Paper_HAT_Schematic_diagram.pdf"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "spi0",
+     "chip_select": "CE0",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/waveshare/e-Paper/master/RaspberryPi_JetsonNano/python/lib/waveshare_epd/epdconfig.py"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi series boards (40PIN header)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/2.13inch-e-paper-hat.htm"
+    },
+    {
+     "model": "Raspberry Pi Zero 2 W",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/2.13inch-e-paper-hat.htm"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/2.13inch-e-paper-hat.htm"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "SPI0 must not be occupied by other drivers/overlays; other SPI users must be disabled",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+    },
+    {
+     "statement": "If spi0-0 is occupied in config.txt, remove that occupation or change the spidev device in epdconfig.py to 0,1",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+    },
+    {
+     "statement": "After running the BCM2835-based C demo, the Pi must be rebooted before the Python demo works",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "V4 is fully compatible with V3",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/2.13inch_e-Paper_HAT_Manual"
+    },
+    {
+     "statement": "Onboard voltage translator, works with 3.3V and 5V controllers",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/2.13inch-e-paper-hat.htm"
+    }
+   ],
+   "variant_id": "waveshare-epaper-2in13",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": true
+   }
+  }
+ ]
+}

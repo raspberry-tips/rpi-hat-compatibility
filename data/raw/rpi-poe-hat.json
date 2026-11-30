@@ -1,0 +1,121 @@
+{
+ "board_name": "Raspberry Pi PoE HAT (original)",
+ "manufacturer": "Raspberry Pi (Trading) Ltd",
+ "variants": [
+  {
+   "variant_name": "Raspberry Pi PoE HAT",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://datasheets.raspberrypi.com/poe/poe-hat-product-brief.pdf"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://datasheets.raspberrypi.com/poe/poe-hat-product-brief.pdf"
+   },
+   "gpio_passthrough": {
+    "value": "extender",
+    "passthrough_mentions_hat": true,
+    "evidence_type": "stated",
+    "source_url": "https://www.raspberrypi.com/news/introducing-power-over-ethernet-poe-hat/"
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://datasheets.raspberrypi.com/poe/poe-hat-product-brief.pdf"
+   },
+   "powers_the_pi": {
+    "value": "yes",
+    "evidence_type": "research",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Supplied spacers must be attached in the four corners; board outline 65 mm x 56.5 mm",
+    "evidence_type": "stated",
+    "source_url": "https://datasheets.raspberrypi.com/poe/poe-hat-product-brief.pdf"
+   },
+   "power_requirements": {
+    "value": "IEEE 802.3af-2003 PoE, input 37–57 V DC, Class 2 device; output 5 V DC / 2.5 A",
+    "evidence_type": "stated",
+    "source_url": "https://datasheets.raspberrypi.com/poe/poe-hat-product-brief.pdf"
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [],
+   "buses_used": [
+    {
+     "bus": "i2c0-id",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://github.com/raspberrypi/linux/blob/rpi-6.12.y/arch/arm/boot/dts/overlays/rpi-poe-overlay.dts"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 3 Model B+ (and later boards)",
+     "evidence_type": "stated",
+     "source_url": "https://datasheets.raspberrypi.com/poe/poe-hat-product-brief.pdf"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "ethernet",
+     "evidence_type": "stated",
+     "source_url": "https://datasheets.raspberrypi.com/poe/poe-hat-product-brief.pdf"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "When the PoE HAT is connected, the Pi must only be powered through the Ethernet cable; no additional power method may be used",
+     "evidence_type": "stated",
+     "source_url": "https://datasheets.raspberrypi.com/poe/poe-hat-product-brief.pdf"
+    },
+    {
+     "statement": "Connects to the Pi only through the four PoE header pins",
+     "evidence_type": "stated",
+     "source_url": "https://datasheets.raspberrypi.com/poe/poe-hat-product-brief.pdf"
+    }
+   ],
+   "stated_compatibilities": [],
+   "no_gpio_signals": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://www.raspberrypi.com/news/introducing-power-over-ethernet-poe-hat/"
+   },
+   "variant_id": "rpi-poe-hat",
+   "source_mentions": {
+    "pcie": false,
+    "fan": true,
+    "poe": true,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

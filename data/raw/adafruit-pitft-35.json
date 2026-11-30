@@ -1,0 +1,201 @@
+{
+ "board_name": "Adafruit PiTFT Plus 480x320 3.5\" TFT+Touchscreen for Raspberry Pi (Product ID 2441)",
+ "manufacturer": "Adafruit Industries",
+ "variants": [
+  {
+   "variant_name": "PiTFT Plus 3.5\" (PID 2441)",
+   "form_factor": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://www.adafruit.com/product/2441"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "research",
+    "source_url": "https://www.adafruit.com/product/2441"
+   },
+   "hat_eeprom": {
+    "value": "yes",
+    "evidence_type": "research",
+    "source_url": "https://github.com/adafruit/Adafruit-PiTFT-3.5-Plus-PCB/blob/master/Adafruit%20PiTFT%20Plus%203.5in.sch"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "~100mA with the backlight fully on; the backlight boost converter is fed from the Pi's 5V",
+    "evidence_type": "stated",
+    "source_url": "https://www.adafruit.com/product/2441"
+   },
+   "device_tree_overlay": {
+    "value": "Device tree overlay is installed by the Adafruit installer script (adafruit-pitft.py, --display=35r); the overlay name for the 3.5\" is not stated",
+    "evidence_type": "stated",
+    "source_url": "https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/faq?view=all"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 25,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO #25",
+     "function": "gpio",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 24,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO #24",
+     "function": "gpio",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 18,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO #18 (Lite #18)",
+     "function": "pwm",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/faq?view=all"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "spi0",
+     "chip_select": "CE0",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    },
+    {
+     "bus": "spi0",
+     "chip_select": "CE1",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    },
+    {
+     "bus": "pwm",
+     "chip_select": "",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi Zero",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    },
+    {
+     "model": "Raspberry Pi 4",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    },
+    {
+     "model": "Raspberry Pi 3",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    },
+    {
+     "model": "Raspberry Pi 2",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    },
+    {
+     "model": "Raspberry Pi Model A+",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    },
+    {
+     "model": "Raspberry Pi Model B+",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    },
+    {
+     "model": "any Raspberry Pi with a 2x20 header (generic statement, Pi 5 not named)",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    }
+   ],
+   "other_connectors_used": [],
+   "stated_incompatibilities": [
+    {
+     "statement": "Not usable with the original Pi 1 (Pi A or Pi B) that has a 2x13 connector",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    },
+    {
+     "statement": "OpenGL-accelerated software does not appear on the PiTFT in console/framebuffer mode; HDMI mirroring (fbcp) is needed as a workaround",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/faq?view=all"
+    },
+    {
+     "statement": "PWM backlight control on GPIO18 requires the STMPE backlight control to be inactive, because the STMPE GPIO overrides the PWM output",
+     "evidence_type": "stated",
+     "source_url": "https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/faq?view=all"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "An HDMI display can be connected at the same time",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    },
+    {
+     "statement": "All GPIO other than the SPI pins and GPIO 24/25/18 are unused by the board",
+     "evidence_type": "stated",
+     "source_url": "https://www.adafruit.com/product/2441"
+    }
+   ],
+   "variant_id": "adafruit-pitft-35",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

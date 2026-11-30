@@ -1,0 +1,158 @@
+{
+ "board_name": "PCIe TO M.2 Board (E)",
+ "manufacturer": "Waveshare",
+ "variants": [
+  {
+   "variant_name": "PCIe TO M.2 Board (E)",
+   "form_factor": {
+    "value": "other",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_Board_(E)"
+   },
+   "mount_position": {
+    "value": "cable-connected",
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/pcie-to-m.2-board-e.htm"
+   },
+   "uses_fan_connector": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/pcie-to-m.2-board-e.htm"
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "Additional 5V supply via 2PIN cable recommended because the PCIe cable supplies only 5W; fan powered 5V from Pi 5 fan header",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_Board_(E)"
+   },
+   "device_tree_overlay": {
+    "value": "dtparam=pciex1 (if PCIe not enabled); dtparam=pciex1_gen=3 for Gen3",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_Board_(E)"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "photo",
+     "source_url": ""
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "other",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/pcie-to-m.2-board-e.htm"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_Board_(E)"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/pcie-to-m.2-board-e.htm"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/pcie-to-m.2-board-e.htm"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/pcie-to-m.2-board-e.htm"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/pcie-to-m.2-board-e.htm"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Does not support NVMe boot by default; requires EEPROM BOOT_ORDER modification",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_Board_(E)"
+    },
+    {
+     "statement": "Only NVMe protocol SSDs supported",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/pcie-to-m.2-board-e.htm"
+    },
+    {
+     "statement": "Hailo-8 works but only at Gen2 rate with reduced performance",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_M.2_Board_(E)"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Takes the Hailo-8 AI accelerator module",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/pcie-to-m.2-board-e.htm"
+    },
+    {
+     "statement": "Supports booting Pi 5 from SSD, Gen2 and Gen3 modes",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/pcie-to-m.2-board-e.htm"
+    }
+   ],
+   "variant_id": "waveshare-pcie-to-m2-e",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

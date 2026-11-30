@@ -1,0 +1,451 @@
+{
+ "board_name": "RS485 CAN HAT",
+ "manufacturer": "Waveshare",
+ "variants": [
+  {
+   "variant_name": "Current version (12 MHz crystal)",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://files.waveshare.com/upload/1/1d/RS485_CAN_HAT_Schematic.pdf"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "3.3V operating voltage, supplied from the Pi's 3V3 pin",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+   },
+   "device_tree_overlay": {
+    "value": "dtparam=spi=on; dtoverlay=mcp2515-can0,oscillator=12000000,interrupt=25,spimaxfrequency=2000000",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "3V3",
+     "function": "power-3v3",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "SCK",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "MOSI",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "MISO",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "CS (CE0)",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 25,
+     "wiringpi_pin": -1,
+     "signal_label": "INT",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "RXD",
+     "function": "uart",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "TXD",
+     "function": "uart",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": -1,
+     "signal_label": "RSE",
+     "function": "gpio-output",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "spi0",
+     "chip_select": "CE0",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "bus": "uart0",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "On Raspberry Pi 3B the serial port is used by Bluetooth; the Bluetooth overlay setting must be commented out",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "statement": "On Bookworm only lgpio works; bcm2835 and wiringPi libraries cannot be used",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "statement": "Automatic RS485 transceiver control limits baud rate; manual control recommended for high baud rates",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Usable with X3-Pi (enable serial port and SPI2 via srpi-config)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    }
+   ],
+   "variant_id": "waveshare-rs485-can-hat",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": true
+   }
+  },
+  {
+   "variant_name": "Older version (8 MHz crystal, purchased before August 2019)",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://files.waveshare.com/upload/1/1d/RS485_CAN_HAT_Schematic.pdf"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "3.3V operating voltage, supplied from the Pi's 3V3 pin",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+   },
+   "device_tree_overlay": {
+    "value": "dtparam=spi=on; dtoverlay=mcp2515-can0,oscillator=8000000,interrupt=25,spimaxfrequency=1000000",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "3V3",
+     "function": "power-3v3",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "SCK",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "MOSI",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "MISO",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "CS (CE0)",
+     "function": "spi",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 25,
+     "wiringpi_pin": -1,
+     "signal_label": "INT",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "RXD",
+     "function": "uart",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "TXD",
+     "function": "uart",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": -1,
+     "signal_label": "RSE",
+     "function": "gpio-output",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "spi0",
+     "chip_select": "CE0",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "bus": "uart0",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "On Raspberry Pi 3B the serial port is used by Bluetooth; the Bluetooth overlay setting must be commented out",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/RS485_CAN_HAT"
+    }
+   ],
+   "stated_compatibilities": [],
+   "variant_id": "waveshare-rs485-can-hat~1",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": true
+   }
+  }
+ ]
+}

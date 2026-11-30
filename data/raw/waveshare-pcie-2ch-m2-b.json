@@ -1,0 +1,146 @@
+{
+ "board_name": "PCIe TO 2-CH M.2 HAT+ (B)",
+ "manufacturer": "Waveshare",
+ "variants": [
+  {
+   "variant_name": "PCIe TO 2-CH M.2 HAT+ (B) (SKU 27710)",
+   "form_factor": {
+    "value": "HAT+",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PCIe_TO_2-CH_M.2_HAT%2B_(B)"
+   },
+   "mount_position": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PCIe_TO_2-CH_M.2_HAT%2B_(B)"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/pcie-to-2-ch-m.2-hat-plus-b.htm"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "Standoff pack and 2*20 pin header included; height not stated",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/pcie-to-2-ch-m.2-hat-plus-b.htm"
+   },
+   "power_requirements": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "device_tree_overlay": {
+    "value": "dtparam=pciex1 in /boot/firmware/config.txt if PCIe is not enabled; PCIe Gen2 x1 only",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PCIe_TO_2-CH_M.2_HAT%2B_(B)"
+   },
+   "header_pins": [],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_2-CH_M.2_HAT%2B_(B)"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x40",
+     "device": "INA219",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_2-CH_M.2_HAT%2B_(B)"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_2-CH_M.2_HAT%2B_(B)"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_2-CH_M.2_HAT%2B_(B)"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/pcie-to-2-ch-m.2-hat-plus-b.htm"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Only NVMe protocol SSDs supported (no SATA M.2)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/pcie-to-2-ch-m.2-hat-plus-b.htm"
+    },
+    {
+     "statement": "PCIe Gen3 not supported; Gen2 x1 only",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_2-CH_M.2_HAT%2B_(B)"
+    },
+    {
+     "statement": "NVMe boot requires modifying bootloader config (NVME_CONTROLLER=1, BOOT_ORDER)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_2-CH_M.2_HAT%2B_(B)"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Supports booting Pi 5 from NVMe SSD (recommended boot SSD on NVME1)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_2-CH_M.2_HAT%2B_(B)"
+    },
+    {
+     "statement": "Supports Hailo-8 in one slot, but only Gen2 and bandwidth shared with the other slot",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PCIe_TO_2-CH_M.2_HAT%2B_(B)"
+    }
+   ],
+   "variant_id": "waveshare-pcie-2ch-m2-b",
+   "source_mentions": {
+    "pcie": true,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "board_name": "HiFiBerry DAC2 HD",
+ "manufacturer": "HiFiBerry",
+ "variants": [
+  {
+   "variant_name": "DAC2 HD",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+   },
+   "hat_plus_class": {
+    "value": "legacy-hat",
+    "evidence_type": "stated",
+    "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+   },
+   "height_or_spacers": {
+    "value": "4 x M2.5x12mm spacers included",
+    "evidence_type": "stated",
+    "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+   },
+   "power_requirements": {
+    "value": "Powered from the Pi, <1W",
+    "evidence_type": "stated",
+    "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+   },
+   "device_tree_overlay": {
+    "value": "dtoverlay=hifiberry-dacplushd (requires kernel >= 4.19.97)",
+    "evidence_type": "stated",
+    "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 3,
+     "bcm_gpio": 2,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO2 / I2C SDA",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    },
+    {
+     "physical_pin": 5,
+     "bcm_gpio": 3,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO3 / I2C SCL",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    },
+    {
+     "physical_pin": 12,
+     "bcm_gpio": 18,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO18",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    },
+    {
+     "physical_pin": 35,
+     "bcm_gpio": 19,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO19",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    },
+    {
+     "physical_pin": 38,
+     "bcm_gpio": 20,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO20",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    },
+    {
+     "physical_pin": 40,
+     "bcm_gpio": 21,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO21",
+     "function": "i2s",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 16,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO16",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    },
+    {
+     "physical_pin": 27,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "ID_SD",
+     "function": "id-eeprom",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    },
+    {
+     "physical_pin": 28,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "ID_SC",
+     "function": "id-eeprom",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    },
+    {
+     "bus": "i2s",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    },
+    {
+     "bus": "i2c0-id",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x4c",
+     "device": "PCM1792A DAC",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/hifiberry/linux/rpi-5.15.y/arch/arm/boot/dts/overlays/hifiberry-dacplushd-overlay.dts"
+    },
+    {
+     "address": "0x62",
+     "device": "clock generator (PLL)",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://raw.githubusercontent.com/hifiberry/linux/rpi-5.15.y/arch/arm/boot/dts/overlays/hifiberry-dacplushd-overlay.dts"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "All Raspberry Pi models with a 40-pin GPIO connector",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Interoperability with any other add-on card is not guaranteed; I2C bus sharing may fail due to pull-up resistors",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    },
+    {
+     "statement": "Connecting the board via cables is not a supported configuration",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    },
+    {
+     "statement": "The 3.3V line supplies only a few milliamps",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/hardware/gpio-usage-of-hifiberry-boards/"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Takes the HiFiBerry DSP add-on board",
+     "evidence_type": "stated",
+     "source_url": "https://www.hifiberry.com/docs/data-sheets/datasheet-dac-hd/"
+    }
+   ],
+   "variant_id": "hifiberry-dac2-hd",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": true,
+    "uart0": false
+   }
+  }
+ ]
+}

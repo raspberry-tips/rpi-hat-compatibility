@@ -1,0 +1,148 @@
+{
+ "board_name": "PoE M.2 HAT+ (B)",
+ "manufacturer": "Waveshare",
+ "variants": [
+  {
+   "variant_name": "PoE M.2 HAT+ (B)",
+   "form_factor": {
+    "value": "HAT+",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/poe-m.2-hat-plus-b.htm"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PoE_M.2_HAT%2B_(B)"
+   },
+   "gpio_passthrough": {
+    "value": "yes",
+    "passthrough_mentions_hat": true,
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/poe-m.2-hat-plus-b.htm"
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/poe-m.2-hat-plus-b.htm"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/poe-m.2-hat-plus-b.htm"
+   },
+   "height_or_spacers": {
+    "value": "Board size stated inconsistently: 56.5 × 70.0 mm (wiki) vs 56.0 × 85.0 mm (shop); height not stated",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PoE_M.2_HAT%2B_(B)"
+   },
+   "power_requirements": {
+    "value": "PoE input 37-57V DC (IEEE 802.3af/at); outputs 5V 4.5A max on GPIO header, 12V 2A max on 2P header, max 25W total",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PoE_M.2_HAT%2B_(B)"
+   },
+   "device_tree_overlay": {
+    "value": "dtparam=pciex1 (and optionally dtparam=pciex1_gen=3) in /boot/firmware/config.txt; usb_max_current_enable=1 if power limitation prompt appears",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/PoE_M.2_HAT%2B_(B)"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PoE_M.2_HAT%2B_(B)"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "other",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/poe-m.2-hat-plus-b.htm"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PoE_M.2_HAT%2B_(B)"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "ethernet",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/poe-m.2-hat-plus-b.htm"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PoE_M.2_HAT%2B_(B)"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PoE_M.2_HAT%2B_(B)"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Not usable with Raspberry Pi 4B or 3B/3B+",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PoE_M.2_HAT%2B_(B)"
+    },
+    {
+     "statement": "Power supply limitation prompt may appear; workaround usb_max_current_enable=1 in config.txt",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/PoE_M.2_HAT%2B_(B)"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Compatible with official Pi 5 Active Cooler",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/poe-m.2-hat-plus-b.htm"
+    },
+    {
+     "statement": "Stackable GPIO header allows connecting other HATs",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/poe-m.2-hat-plus-b.htm"
+    }
+   ],
+   "variant_id": "waveshare-poe-m2-hat-plus-b",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": true,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "board_name": "SX1262 868M LoRa HAT",
+ "manufacturer": "Waveshare",
+ "variants": [
+  {
+   "variant_name": "SX1262 868M LoRa HAT",
+   "form_factor": {
+    "value": "HAT",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/sx1262-868m-lora-hat.htm"
+   },
+   "mount_position": {
+    "value": "on-top",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/sx1262-868m-lora-hat.htm"
+   },
+   "gpio_passthrough": {
+    "value": "no",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "photo",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "no",
+    "evidence_type": "research",
+    "source_url": "https://www.waveshare.com/w/upload/0/09/SX1262_LoRa_HAT_SchDoc.pdf"
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "height_or_spacers": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "power_requirements": {
+    "value": "5V supply; SX1262 transmit current 133mA transient, receive 11mA, sleep 2uA; logic level 3.3V/5V",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/sx1262-868m-lora-hat.htm"
+   },
+   "device_tree_overlay": {
+    "value": "No overlay named; serial port is enabled via raspi-config (Interfacing Options -> Serial -> No -> Yes); demo uses /dev/ttyS0 at 9600 baud",
+    "evidence_type": "stated",
+    "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+   },
+   "header_pins": [
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 14,
+     "wiringpi_pin": 15,
+     "signal_label": "TXD",
+     "function": "uart",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 15,
+     "wiringpi_pin": 16,
+     "signal_label": "RXD",
+     "function": "uart",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 22,
+     "wiringpi_pin": 3,
+     "signal_label": "M0 (P_22)",
+     "function": "gpio-output",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 27,
+     "wiringpi_pin": 2,
+     "signal_label": "M1 (P_27)",
+     "function": "gpio-output",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": 4,
+     "wiringpi_pin": 7,
+     "signal_label": "AUX (P4)",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/w/upload/0/09/SX1262_LoRa_HAT_SchDoc.pdf"
+    },
+    {
+     "physical_pin": 0,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "GND",
+     "function": "ground",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "uart0",
+     "chip_select": "",
+     "usage": "configurable",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    }
+   ],
+   "i2c_devices": [],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 3B+",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    },
+    {
+     "model": "Raspberry Pi 4B",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    },
+    {
+     "model": "Raspberry Pi Zero 2 W",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/sx1262-868m-lora-hat.htm"
+    },
+    {
+     "model": "Raspberry Pi series boards (generic statement)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/sx1262-868m-lora-hat.htm"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "usb",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/sx1262-868m-lora-hat.htm"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Does not support LoRaWAN (private protocol)",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    },
+    {
+     "statement": "Cannot communicate with other LoRa modules/series; must be used in pairs",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    },
+    {
+     "statement": "Demo defaults to ttyS0; Pi serial port may differ, check /dev/serial*",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    },
+    {
+     "statement": "Possible system issue; Waveshare recommends stable Raspberry Pi Buster system",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/wiki/SX1262_868M_LoRa_HAT"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "Uses the standard 40-pin header and fits the Raspberry Pi boards",
+     "evidence_type": "stated",
+     "source_url": "https://www.waveshare.com/sx1262-868m-lora-hat.htm"
+    }
+   ],
+   "variant_id": "waveshare-sx1262-lora-hat",
+   "source_mentions": {
+    "pcie": false,
+    "fan": false,
+    "poe": false,
+    "i2s": false,
+    "uart0": true
+   }
+  }
+ ]
+}

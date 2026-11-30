@@ -1,0 +1,222 @@
+{
+ "board_name": "Geekworm X1202 UPS",
+ "manufacturer": "Geekworm (SupTronics)",
+ "variants": [
+  {
+   "variant_name": "X1202",
+   "form_factor": {
+    "value": "bottom-board",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1202"
+   },
+   "mount_position": {
+    "value": "below-pi",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1202"
+   },
+   "gpio_passthrough": {
+    "value": "unknown",
+    "passthrough_mentions_hat": false,
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_eeprom": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "hat_plus_class": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_pcie_ffc": {
+    "value": "no",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1202"
+   },
+   "uses_fan_connector": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "uses_poe_header": {
+    "value": "unknown",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "powers_the_pi": {
+    "value": "yes",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1202"
+   },
+   "height_or_spacers": {
+    "value": "PCB 97.4mm x 85mm",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1202"
+   },
+   "power_requirements": {
+    "value": "5V 5A via X1202 USB-C, or 6-18V >=3A via DC 5521 jack / XH2.54; never both at once; UPS output 5.1V max 5A",
+    "evidence_type": "stated",
+    "source_url": "https://wiki.geekworm.com/X1202"
+   },
+   "device_tree_overlay": {
+    "value": "",
+    "evidence_type": "not_stated",
+    "source_url": ""
+   },
+   "header_pins": [
+    {
+     "physical_pin": 3,
+     "bcm_gpio": 2,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO2 I2C-SDA",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202_Hardware"
+    },
+    {
+     "physical_pin": 5,
+     "bcm_gpio": 3,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO3 I2C-SCL",
+     "function": "i2c",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202_Hardware"
+    },
+    {
+     "physical_pin": 31,
+     "bcm_gpio": 6,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO6 PLD",
+     "function": "gpio-input",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202_Hardware"
+    },
+    {
+     "physical_pin": 36,
+     "bcm_gpio": 16,
+     "wiringpi_pin": -1,
+     "signal_label": "GPIO16 charge control",
+     "function": "gpio-output",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202_Hardware"
+    },
+    {
+     "physical_pin": 2,
+     "bcm_gpio": -1,
+     "wiringpi_pin": -1,
+     "signal_label": "5V",
+     "function": "power-5v",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    }
+   ],
+   "buses_used": [
+    {
+     "bus": "i2c1",
+     "chip_select": "",
+     "usage": "always",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    }
+   ],
+   "i2c_devices": [
+    {
+     "address": "0x36",
+     "device": "Battery fuel gauge (Maxim; FAQ references MAX17040G+ for register documentation)",
+     "source_kind": "board-source",
+     "alternative_addresses": [],
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    }
+   ],
+   "compatible_pi_models": [
+    {
+     "model": "Raspberry Pi 5",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    }
+   ],
+   "other_connectors_used": [
+    {
+     "connector": "pogo-pins",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    },
+    {
+     "connector": "usb",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    },
+    {
+     "connector": "other",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    }
+   ],
+   "stated_incompatibilities": [
+    {
+     "statement": "Do not power the Pi 5 through its own USB-C port when using the X1202",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    },
+    {
+     "statement": "Never use the X1202 USB-C input and DC input at the same time",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    },
+    {
+     "statement": "UPS shuts down within 3 s if it does not detect a Pi 5 (no standalone/non-pogo use)",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    },
+    {
+     "statement": "Pi 5 reports power supply not capable of 5A; workaround PSU_MAX_CURRENT=5000 in EEPROM config",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    },
+    {
+     "statement": "Header pin leads on the Pi underside (pins 3 and 5) can block pogo contact; trimming needed if I2C not detected",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    }
+   ],
+   "stated_compatibilities": [
+    {
+     "statement": "HATs can be used on top alongside the X1202",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    },
+    {
+     "statement": "Matching Geekworm NVMe boards: X1000, X1001, X1003, X1004, X1012 and X1015",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    },
+    {
+     "statement": "X1202-C1 case leaves space for Pi 5 PIP boards on top",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    },
+    {
+     "statement": "Works with the Raspberry Pi USB-C power supply as input",
+     "evidence_type": "stated",
+     "source_url": "https://wiki.geekworm.com/X1202"
+    }
+   ],
+   "variant_id": "geekworm-x1202",
+   "source_mentions": {
+    "pcie": true,
+    "fan": true,
+    "poe": true,
+    "i2s": false,
+    "uart0": false
+   }
+  }
+ ]
+}
