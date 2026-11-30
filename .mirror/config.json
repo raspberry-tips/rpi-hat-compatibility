@@ -21,8 +21,7 @@
   ],
   "kaggle_keywords": [
     "computer science",
-    "electronics",
-    "internet of things"
+    "electronics"
   ],
   "update_frequency": "quarterly",
   "sources": "Manufacturer product pages, documentation, datasheets, schematics and GitHub repositories (Raspberry Pi, Pimoroni, Adafruit, Waveshare, HiFiBerry, Geekworm, Argon40, SunFounder and others), official device-tree overlays. Every fact links its own source in evidence.csv. Method: https://github.com/raspberry-tips/rpi-hat-compatibility",
